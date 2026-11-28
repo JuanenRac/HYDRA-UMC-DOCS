@@ -304,24 +304,24 @@ EXTRAS = {'build_extra': {'en': 'All six firmware components (three bootloaders 
                                'reencaminha pedidos deve decidir quem pode gravar'},
                         '`src/cm5_host/spi_bridge/spi_bridge/http_service.py`']],
               'never': {'en': '**What it never does today:** provide an emergency stop, software limits, interlocks, the power-loss dump to FRAM or any motion command; '
-                              'Secure Boot and read-out protection of the flash are not claimed. Read the safety box at the top before relying on anything here.',
+                              'Secure Boot and read-out protection of the flash are not claimed. A software stop frame on the stack bus is written and tested on the host (`docs/ESTOP_CAN.md`); it has never run on a board and does not replace a hardware emergency stop. Read the safety box at the top before relying on anything here.',
                         'es': '**Lo que hoy nunca hace:** dar una parada de emergencia, límites por software, enclavamientos, el volcado a FRAM al perder la '
-                              'alimentación ni ninguna orden de movimiento; no se afirma Secure Boot ni protección de lectura de la flash. Lee el recuadro de seguridad '
+                              'alimentación ni ninguna orden de movimiento; no se afirma Secure Boot ni protección de lectura de la flash. Hay una trama de parada por software en el bus de la pila, escrita y probada en el host (`docs/ESTOP_CAN.md`); nunca se ha ejecutado en una placa y no sustituye a una parada de emergencia por hardware. Lee el recuadro de seguridad '
                               'de arriba antes de fiarte de algo de aquí.',
                         'de': '**Was es heute nie tut:** einen Not-Halt, Software-Grenzen, Verriegelungen, den Sicherungsabzug in den FRAM bei Spannungsverlust oder '
-                              'irgendeinen Bewegungsbefehl bereitstellen; Secure Boot und Ausleseschutz des Flashs werden nicht behauptet. Lies den Sicherheitskasten '
+                              'irgendeinen Bewegungsbefehl bereitstellen; Secure Boot und Ausleseschutz des Flashs werden nicht behauptet. Ein Software-Stopp-Frame auf dem Stack-Bus ist geschrieben und auf dem Host getestet (`docs/ESTOP_CAN.md`); er lief noch nie auf einer Platine und ersetzt keinen Hardware-Not-Halt. Lies den Sicherheitskasten '
                               'oben, bevor du dich auf etwas hier verlässt.',
                         'fr': "**Ce qu'il ne fait jamais aujourd'hui :** fournir un arrêt d'urgence, des limites logicielles, des verrouillages, la sauvegarde vers la "
                               'FRAM en cas de coupure ni aucune commande de mouvement ; Secure Boot et la protection en lecture de la flash ne sont pas revendiqués. '
-                              "Lisez l'encadré de sécurité en haut avant de vous fier à quoi que ce soit ici.",
+                              "Une trame d'arrêt logiciel sur le bus de la pile est écrite et testée sur l'hôte (`docs/ESTOP_CAN.md`) ; elle n'a jamais tourné sur une carte et ne remplace pas un arrêt d'urgence matériel. Lisez l'encadré de sécurité en haut avant de vous fier à quoi que ce soit ici.",
                         'it': '**Cosa non fa mai oggi:** fornire un arresto di emergenza, limiti software, interblocchi, il salvataggio su FRAM alla perdita di '
-                              'alimentazione né alcun comando di movimento; Secure Boot e protezione in lettura della flash non sono dichiarati. Leggi il riquadro di '
+                              'alimentazione né alcun comando di movimento; Secure Boot e protezione in lettura della flash non sono dichiarati. Una trama di arresto software sul bus dello stack è scritta e provata su host (`docs/ESTOP_CAN.md`); non è mai stata eseguita su una scheda e non sostituisce un arresto di emergenza hardware. Leggi il riquadro di '
                               'sicurezza in alto prima di fidarti di qualsiasi cosa qui.',
                         'ja': '**現時点で絶対にしないこと：** 非常停止、ソフトウェア制限、インターロック、電源喪失時の FRAM へのダンプ、あらゆる動作コマンドの提供。Secure Boot '
-                              'とフラッシュの読み出し保護は主張していません。ここにあるものを頼りにする前に、冒頭の安全に関する注意を読んでください。',
-                        'zh': '**目前绝不做的事：** 提供紧急停止、软件限位、联锁、掉电时转储到 FRAM 或任何运动命令；不声称具备 Secure Boot 和闪存读出保护。依赖这里的任何内容之前，请先阅读顶部的安全说明框。',
+                              'とフラッシュの読み出し保護は主張していません。スタックバス上のソフトウェア停止フレームは実装済みでホスト上でテストされています（`docs/ESTOP_CAN.md`）が、基板上で動かしたことは一度もなく、ハードウェアの非常停止の代わりにはなりません。ここにあるものを頼りにする前に、冒頭の安全に関する注意を読んでください。',
+                        'zh': '**目前绝不做的事：** 提供紧急停止、软件限位、联锁、掉电时转储到 FRAM 或任何运动命令；不声称具备 Secure Boot 和闪存读出保护。堆栈总线上的软件停止帧已编写并在主机上测试过（`docs/ESTOP_CAN.md`），但从未在电路板上运行过，也不能替代硬件紧急停止。依赖这里的任何内容之前，请先阅读顶部的安全说明框。',
                         'pt': '**O que hoje nunca faz:** dar uma paragem de emergência, limites por software, bloqueios, o despejo para a FRAM na perda de alimentação '
-                              'nem qualquer comando de movimento; não se afirma Secure Boot nem proteção de leitura da flash. Leia a caixa de segurança no topo antes de '
+                              'nem qualquer comando de movimento; não se afirma Secure Boot nem proteção de leitura da flash. Existe uma trama de paragem por software no barramento da pilha, escrita e testada no anfitrião (`docs/ESTOP_CAN.md`); nunca correu numa placa e não substitui uma paragem de emergência por hardware. Leia a caixa de segurança no topo antes de '
                               'confiar em algo daqui.'}},
  'interfaces': {'head': 'topic',
                 'rows': [['CAN, FDCAN1 in classic mode',
