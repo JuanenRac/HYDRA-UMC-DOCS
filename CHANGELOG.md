@@ -4,6 +4,7 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **The firmware README source names the software stop frame** (eight languages): written and tested on the host, never run on a board, and no replacement for a hardware emergency stop.
 - **The README sources follow the redesigned Android control app and two honesty notes:** the overview, the home screen and the server health lines of the Android app (eight languages) come from its current README, and the notes of the URDF editor and of the 3D path planner now say that nothing there has been checked on a physical robot. Four reviewed claim lines that no README says any more are removed from the allow-list.
 - **Two README sources say what the code does:** the synthetic data generator renders with its own 2D rasterizer (not with the TWIN engine), and the OpenPnP bridge starts as a service with one configuration file (eight languages).
 - **The README source of the Android control app names the in-app QR reader, the several saved servers and the server fault record and board health** (eight languages).
