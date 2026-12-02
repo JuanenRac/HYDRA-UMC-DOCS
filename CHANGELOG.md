@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **The simulated head answers the eight-byte form of the quick state:** `error_reason` and `clear_result` of `hydra_umc_docs.fake_urtc` add the bytes 6 and 7 of 0x111 that the protocol specification and the conformance vectors define, so every vector the head can answer is reproduced.
+
 - **The test count of the SUITE follows its new check of the grouped menu** (79 offline verifiers).
 
 - **One reader for the number of tests:** `tools/test_count_reader.py` measures (in GitHub Actions), reads (the report of the last run) and checks the test counts; the weekly count workflow now keeps its report as an artifact and fails when the Tests badge or row of any README of the family differs from the measured number.

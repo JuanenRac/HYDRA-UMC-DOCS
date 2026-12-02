@@ -31,6 +31,8 @@ def test_the_active_tool_answers_have_the_bytes_of_the_vectors() -> None:
     assert _answers(FakeUrtcConfig(tool_id=10, system_error=True, thermal_fault=2, reset_cause=None), 0x110) == [(0x111, "0A01000002")]
     assert _answers(FakeUrtcConfig(tool_id=0, thermal_fault=0, reset_cause=1), 0x110) == [(0x111, "000000000001")]
     assert _answers(FakeUrtcConfig(tool_id=25, booting=True, thermal_fault=1, reset_cause=8), 0x110) == [(0x111, "190000010108")]
+    assert _answers(FakeUrtcConfig(tool_id=10, system_error=True, thermal_fault=0, reset_cause=8, error_reason=5, clear_result=5), 0x110) == [(0x111, "0A01000000080505")]
+    assert _answers(FakeUrtcConfig(tool_id=0, thermal_fault=0, reset_cause=8, error_reason=0), 0x110) == [(0x111, "00000000000800")]
 
 
 def test_the_version_answers_have_the_frames_of_the_vectors() -> None:
@@ -52,6 +54,7 @@ def test_every_vector_of_urtc_that_the_head_answers_is_reproduced() -> None:
         config = FakeUrtcConfig(
             tool_id=data[0], system_error=bool(data[1]), can_error=bool(data[2]), booting=bool(data[3]),
             thermal_fault=data[4] if len(data) > 4 else None, reset_cause=data[5] if len(data) > 5 else None,
+            error_reason=data[6] if len(data) > 6 else None, clear_result=data[7] if len(data) > 7 else None,
         )
         assert _answers(config, 0x110) == [(0x111, vector["data"].upper())], vector["name"]
     for vector in vectors["version_query"]:
