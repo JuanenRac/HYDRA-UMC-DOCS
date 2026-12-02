@@ -4,6 +4,7 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **The README of the mesh package has a source:** `readme_src/repos/HYDRA_UMC_MESHES.py` writes the eight READMEs of HYDRA-UMC-MESHES in the universal layout, and a source may now give its own list for the Contributing section (the mesh package has no `ci_validate`, so it names the checks it really has).
 - **The firmware README source names the software stop frame** (eight languages): written and tested on the host, never run on a board, and no replacement for a hardware emergency stop.
 - **The README sources follow the redesigned Android control app and two honesty notes:** the overview, the home screen and the server health lines of the Android app (eight languages) come from its current README, and the notes of the URDF editor and of the 3D path planner now say that nothing there has been checked on a physical robot. Four reviewed claim lines that no README says any more are removed from the allow-list.
 - **Two README sources say what the code does:** the synthetic data generator renders with its own 2D rasterizer (not with the TWIN engine), and the OpenPnP bridge starts as a service with one configuration file (eight languages).
