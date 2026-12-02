@@ -618,7 +618,7 @@
     "HYDRA-UMC-SDK": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 1337,
+        "count": 1361,
         "command": "python -m unittest discover -s clients/python/tests",
         "method": "exact"
       },
