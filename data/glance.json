@@ -4,7 +4,7 @@
       "hardware": "in_use",
       "target": "board",
       "tests": {
-        "count": 1542,
+        "count": 1547,
         "command": "python -m unittest discover -s tests -p 'test_*.py'",
         "method": "exact"
       }
@@ -501,7 +501,7 @@
     "HYDRA-UMC-OPS-AGENT": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 533,
+        "count": 600,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },
@@ -548,7 +548,7 @@
     "HYDRA-UMC-OS-REBUILDER": {
       "hardware": "simulated",
       "tests": {
-        "count": 391,
+        "count": 486,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },
@@ -785,7 +785,7 @@
     "HYDRA-UMC-UPDATER": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 861,
+        "count": 943,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },
