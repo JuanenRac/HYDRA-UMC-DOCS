@@ -7,7 +7,8 @@
 # therefore not run on a plain PC. This workflow fetches every repository next to this one, runs the check there and prints what it
 # measured. Every Monday (and by hand) it also writes the numbers of the toolchains into data/glance.json (`tests.method: "exact"` is what
 # turns the Tests line of a README green) and opens one pull request here when the file changed; the READMEs of the other repositories are then
-# regenerated from it.
+# regenerated from it. The last steps keep the numbers as the artifact `test-counts` (read by tools/test_count_reader.py) and fail the run when a README
+# of the family states another number than the measured one.
 name: HYDRA-UMC count the tests of the family
 
 on:
@@ -111,3 +112,18 @@ jobs:
           if [ -z "$(gh pr list --repo "${{ github.repository }}" --head "$branch" --json number --jq '.[0].number')" ]; then
             gh pr create --repo "${{ github.repository }}" --head "$branch" --base main --title "Record the test counts collected by the toolchains"               --body "The weekly count of the tests of the family changed data/glance.json: the numbers come from the listings of the runners of each suite, and tests.method exact marks the ones that were collected. The READMEs of the other repositories are regenerated from this file afterwards."               || echo "::warning::the pull request could not be opened; the branch ${branch} holds the change"
           fi
+
+      - name: Write the report of the counts (the file other tools read)
+        run: python tools/test_count_reader.py from-glance data/glance.json --out test-counts.json
+        working-directory: HYDRA-UMC-DOCS
+
+      - name: Keep the report as an artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: test-counts
+          path: HYDRA-UMC-DOCS/test-counts.json
+          retention-days: 30
+
+      - name: Fail when a README or a manifest does not say the measured number
+        run: python tools/test_count_reader.py check test-counts.json --workspace ..
+        working-directory: HYDRA-UMC-DOCS

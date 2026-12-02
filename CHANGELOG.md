@@ -6,6 +6,7 @@ All notable changes to this project are documented here.
 
 - **The test count of the SUITE follows its new check of the grouped menu** (79 offline verifiers).
 
+- **One reader for the number of tests:** `tools/test_count_reader.py` measures (in GitHub Actions), reads (the report of the last run) and checks the test counts; the weekly count workflow now keeps its report as an artifact and fails when the Tests badge or row of any README of the family differs from the measured number.
 - **The test count of the SUITE follows its new check of the next steps** (78 offline verifiers).
 
 - **The README of the mesh package has a source:** `readme_src/repos/HYDRA_UMC_MESHES.py` writes the eight READMEs of HYDRA-UMC-MESHES in the universal layout, and a source may now give its own list for the Contributing section (the mesh package has no `ci_validate`, so it names the checks it really has).
