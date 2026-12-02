@@ -4,7 +4,7 @@
       "hardware": "in_use",
       "target": "board",
       "tests": {
-        "count": 1525,
+        "count": 1534,
         "command": "python -m unittest discover -s tests -p 'test_*.py'",
         "method": "exact"
       }
@@ -322,7 +322,7 @@
     "HYDRA-UMC-EDITOR-STL": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 361,
+        "count": 363,
         "command": "python -m pytest tests -q",
         "method": "exact"
       },
@@ -334,7 +334,7 @@
     "HYDRA-UMC-EDITOR-URDF": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 708,
+        "count": 729,
         "command": "python -m pytest tests -q",
         "method": "exact"
       },
@@ -346,7 +346,7 @@
     "HYDRA-UMC-GATEWAY-INDUSTRIAL": {
       "hardware": "simulated",
       "tests": {
-        "count": 301,
+        "count": 302,
         "command": "npm test",
         "method": "exact"
       },
@@ -398,7 +398,7 @@
     "HYDRA-UMC-JOB-DISPATCHER": {
       "hardware": "simulated",
       "tests": {
-        "count": 381,
+        "count": 382,
         "command": "go test ./...",
         "method": "exact"
       },
@@ -517,7 +517,7 @@
     "HYDRA-UMC-ORCHESTRATOR": {
       "hardware": "simulated",
       "tests": {
-        "count": 323,
+        "count": 328,
         "command": "cargo test",
         "method": "exact"
       },
@@ -600,7 +600,7 @@
     "HYDRA-UMC-SAFETY-ZONES": {
       "hardware": "simulated",
       "tests": {
-        "count": 1347,
+        "count": 1355,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },
@@ -618,7 +618,7 @@
     "HYDRA-UMC-SDK": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 1329,
+        "count": 1337,
         "command": "python -m unittest discover -s clients/python/tests",
         "method": "exact"
       },
@@ -630,7 +630,7 @@
     "HYDRA-UMC-SEMANTIC-PLANNER": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 489,
+        "count": 553,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },
@@ -647,7 +647,7 @@
     "HYDRA-UMC-SERVER": {
       "hardware": "bench",
       "tests": {
-        "count": 1271,
+        "count": 1295,
         "command": "npm run test:unit",
         "method": "exact"
       },
@@ -665,7 +665,7 @@
     "HYDRA-UMC-STUDIO": {
       "hardware": "bench",
       "tests": {
-        "count": 1839,
+        "count": 1886,
         "command": "npm test",
         "method": "exact"
       },
@@ -729,7 +729,7 @@
     "HYDRA-UMC-SYNTHETIC-DATA-GEN": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 289,
+        "count": 315,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },
@@ -797,7 +797,7 @@
     "HYDRA-UMC-VISION-NODE": {
       "hardware": "simulated",
       "tests": {
-        "count": 660,
+        "count": 677,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },
@@ -846,7 +846,7 @@
     "HYDRA-UMC-VLA-ENGINE": {
       "hardware": "simulated",
       "tests": {
-        "count": 480,
+        "count": 481,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },
