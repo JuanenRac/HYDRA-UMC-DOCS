@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented here.
 
-## [Unreleased]
+## [0.1.7] - The test count of the SUITE follows its new check
 
 - **The test count of the SUITE follows its new check of the grouped menu** (79 offline verifiers).
 
