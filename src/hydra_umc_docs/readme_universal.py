@@ -211,7 +211,9 @@ GPL-3.0-or-later - see LICENSE
                       f"[{K.DOC_CHANGELOG[lg]}](CHANGELOG.md)", f"[{K.DOC_LICENSE[lg]}](LICENSE.md)"]
             parts.append(f"{heading(lg, 'documentation')}\n\n{K.DOCS_INTRO[lg]}\n\n" + "\n".join(f"* {item}" for item in items) + "\n")
         elif section == "contributing":
-            parts.append(f"{heading(lg, 'contributing')}\n\n" + "\n".join(f"* {item}" for item in K.CONTRIB[lg]) + "\n")
+            # a repository whose checks are not the shared ones gives its own list
+            rules = source.CONTRIBUTING(lg) if hasattr(source, "CONTRIBUTING") else K.CONTRIB[lg]
+            parts.append(f"{heading(lg, 'contributing')}\n\n" + "\n".join(f"* {item}" for item in rules) + "\n")
         elif section == "author":
             parts.append(f"{heading(lg, 'author')}\n\n**JuanenRac (Electro Hobby 3D)** · electrohobby3d@gmail.com\n")
         elif section == "license":
