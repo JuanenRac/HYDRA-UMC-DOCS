@@ -4,7 +4,7 @@
       "hardware": "in_use",
       "target": "board",
       "tests": {
-        "count": 1534,
+        "count": 1542,
         "command": "python -m unittest discover -s tests -p 'test_*.py'",
         "method": "exact"
       }
@@ -174,7 +174,7 @@
     "HYDRA-UMC-COGNITIVE-NODE": {
       "hardware": "simulated",
       "tests": {
-        "count": 419,
+        "count": 495,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },
@@ -278,7 +278,7 @@
     "HYDRA-UMC-DOCS": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 326,
+        "count": 329,
         "command": "python -m pytest tests -q",
         "method": "exact"
       },
@@ -600,7 +600,7 @@
     "HYDRA-UMC-SAFETY-ZONES": {
       "hardware": "simulated",
       "tests": {
-        "count": 1355,
+        "count": 1416,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },
@@ -647,7 +647,7 @@
     "HYDRA-UMC-SERVER": {
       "hardware": "bench",
       "tests": {
-        "count": 1295,
+        "count": 1311,
         "command": "npm run test:unit",
         "method": "exact"
       },
@@ -864,7 +864,7 @@
     "HYDRA-UMC-VOICE-UI": {
       "hardware": "simulated",
       "tests": {
-        "count": 504,
+        "count": 582,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },
