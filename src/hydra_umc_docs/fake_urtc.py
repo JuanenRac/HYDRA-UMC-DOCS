@@ -245,6 +245,10 @@ class FakeUrtcConfig:
     thermal_fault: int | None = 0
     #: the reset cause byte of 0x111; None leaves it out (it needs `thermal_fault` too, as the frame is positional)
     reset_cause: int | None = 8
+    #: the error reason byte of 0x111 (why the critical error is latched, 0 = none); None leaves it out (it needs `reset_cause` too)
+    error_reason: int | None = None
+    #: the clear-error result byte of 0x111 (outcome of the last clear command); None leaves it out (it needs `error_reason` too)
+    clear_result: int | None = None
     hardware_id: int = 0x0303CC01
     major: int = 0
     minor: int = 3
@@ -281,7 +285,7 @@ def config_from_dict(data: dict[str, Any]) -> FakeUrtcConfig:
             values[name] = _int(value, name, 0, 31)
         elif name in {"system_error", "can_error", "booting", "bootloader", "accepts_patch_in_end_update"}:
             values[name] = _flag(value, name)
-        elif name in {"thermal_fault", "reset_cause"}:
+        elif name in {"thermal_fault", "reset_cause", "error_reason", "clear_result"}:
             values[name] = None if value is None else _int(value, name, 0, 255)
         elif name == "patch":
             values[name] = None if value is None else _int(value, name, 0, 255)
@@ -298,6 +302,10 @@ def config_from_dict(data: dict[str, Any]) -> FakeUrtcConfig:
     config = FakeUrtcConfig(**values)
     if config.reset_cause is not None and config.thermal_fault is None:
         raise ValueError("reset_cause needs thermal_fault: the frame is positional")
+    if config.error_reason is not None and config.reset_cause is None:
+        raise ValueError("error_reason needs reset_cause: the frame is positional")
+    if config.clear_result is not None and config.error_reason is None:
+        raise ValueError("clear_result needs error_reason: the frame is positional")
     return config
 
 
@@ -338,6 +346,10 @@ class FakeUrtc:
             data += bytes([c.thermal_fault])
             if c.reset_cause is not None:
                 data += bytes([c.reset_cause])
+                if c.error_reason is not None:
+                    data += bytes([c.error_reason])
+                    if c.clear_result is not None:
+                        data += bytes([c.clear_result])
         return CanFrame(ID_ACTIVE_TOOL_RESP, data)
 
     def _version(self) -> list[CanFrame]:
