@@ -14,6 +14,7 @@ Three modes (stdlib only, no third-party imports):
            under GitHub Actions (GITHUB_ACTIONS=true). On a plain PC they fall back to a scan of the source,
            reported as method "approx", which is never trusted by `check`.
   from-glance  make a report from the counts that a glance.json records (the ecosystems that already measure in Actions).
+  apply-glance  write the exact counts of a report into the tests.count of a glance.json (URTC-DOCS).
   read     print the counts of a report: from a file, or the artifact `test-counts` of the latest successful run of
            a workflow (`--artifact OWNER/REPO[:WORKFLOW]`, uses `gh run download`, nothing is measured here).
   check    compare a report with what the documents say: the Tests badge and the Tests row of every README
@@ -43,6 +44,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+from typing import Any, Callable
 
 NO_WINDOW = 0x08000000 if os.name == "nt" else 0
 SKIP_DIRS = {".git", "node_modules", "target", "build", "dist", "__pycache__", ".venv", "venv", ".gradle", ".dart_tool", ".pytest_cache"}
@@ -255,8 +257,8 @@ def native_ctest(repo: Path) -> int | None:
 
 
 # kind -> (marker file(s) deciding that the repo has the suite, native counter (compiles: Actions only))
-def detect(repo: Path) -> dict[str, object]:
-    kinds: dict[str, object] = {}
+def detect(repo: Path) -> dict[str, Callable[[Path], int | None] | None]:
+    kinds: dict[str, Callable[[Path], int | None] | None] = {}
     if python_targets(repo, {}):
         kinds["python"] = None
     if (repo / "Cargo.toml").is_file():
@@ -318,21 +320,23 @@ def spec_from_glance(path: str) -> dict:
     for name, entry in json.loads(text_of(Path(path))).get("repos", {}).items():
         command = (entry.get("tests") or {}).get("command") or ""
         one: dict = {}
-        if re.search(r"cargo", command):
+        if re.search(r"\bcargo\b", command):
             one["kinds"] = ["cargo"]
-        elif re.search(r"go test", command):
+        elif re.search(r"\bgo test\b", command):
             one["kinds"] = ["go"]
-        elif re.search(r"npm", command):
+        elif re.search(r"\bnpm\b", command):
             one["kinds"] = ["js"]
-        elif re.search(r"flutter", command):
+        elif re.search(r"\bflutter\b", command):
             one["kinds"] = ["dart"]
         elif "gradlew" in command:
             one["kinds"] = ["kotlin"]
         elif command:
             one["kinds"] = ["python"]
-            folder = re.search(r"(agent/tests|tests)", command)
+            folder = re.search(r"\b(agent/tests|tests)\b", command)
             start = re.search(r"-s (\S+)", command)
-            one["pytest_dir"] = (folder.group(1) if folder else start.group(1) if start else "tests")
+            explicit = folder.group(1) if folder else start.group(1) if start else None
+            if explicit:   # a command that names no folder runs everything: the folders are found
+                one["pytest_dir"] = explicit
         if one:
             spec[name] = one
     return spec
@@ -345,7 +349,7 @@ def cmd_measure(args) -> int:
         spec[key] = {**spec.get(key, {}), **value}
     names = args.repo or sorted(p.name for p in workspace.iterdir() if p.is_dir() and not p.name.startswith(".") and (p / ".git").exists())
     allow_native = IN_ACTIONS or args.native
-    report = {"schema": 1, "measured_in": "actions" if IN_ACTIONS else "local", "repos": {}}
+    report: dict[str, Any] = {"schema": 1, "measured_in": "actions" if IN_ACTIONS else "local", "repos": {}}
     for name in names:
         repo = workspace / name
         if repo.is_dir():
@@ -367,10 +371,36 @@ def cmd_from_glance(args) -> int:
         tests = entry.get("tests") or {}
         if isinstance(tests.get("count"), int):
             repos[name] = {"count": tests["count"], "method": "exact" if tests.get("method") == "exact" else "approx", "kinds": {"glance": tests["count"]}}
-    report = {"schema": 1, "measured_in": "actions" if IN_ACTIONS else "local", "repos": repos}
+    report: dict[str, Any] = {"schema": 1, "measured_in": "actions" if IN_ACTIONS else "local", "repos": repos}
     if args.out:
         Path(args.out).write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print(f"TEST_COUNT_FROM_GLANCE=DONE repos={len(repos)} exact={sum(r['method'] == 'exact' for r in repos.values())}")
+    return 0
+
+
+def cmd_apply_glance(args) -> int:
+    """Write the exactly measured counts of a report into the tests.count of a glance.json (same layout, only the numbers change)."""
+    path = Path(args.glance)
+    raw = path.read_bytes().decode("utf-8")   # bytes: the line ending of the file is kept
+    data = json.loads(raw)
+    report = load_report(args.report)
+    changed = []
+    for name, entry in data.get("repos", {}).items():
+        row = report["repos"].get(name)
+        tests = entry.get("tests")
+        if not row or not isinstance(tests, dict) or row["method"] != "exact" or row.get("partial") or not row["count"]:
+            continue
+        if tests.get("count") != row["count"]:
+            changed.append(f"{name} {tests.get('count')} -> {row['count']}")
+            tests["count"] = row["count"]
+        if "method" in tests:
+            tests["method"] = "exact"
+    if changed:
+        crlf = "\r" + "\n"
+        newline = crlf if crlf in raw else "\n"
+        path.write_text(json.dumps(data, indent=2, ensure_ascii=False).replace("\n", newline) + newline, encoding="utf-8", newline="")
+    print("\n".join(changed) or "no count changed")
+    print(f"TEST_COUNT_APPLY=DONE changed={len(changed)}")
     return 0
 
 
@@ -459,6 +489,9 @@ def main(argv: list[str] | None = None) -> int:
     glance = sub.add_parser("from-glance", help="make a report from the counts of a glance.json")
     glance.add_argument("glance")
     glance.add_argument("--out")
+    apply = sub.add_parser("apply-glance", help="write the exact counts of a report into a glance.json")
+    apply.add_argument("report")
+    apply.add_argument("glance")
     read = sub.add_parser("read", help="print a report, or fetch the artifact of the latest Actions run")
     read.add_argument("report", nargs="?")
     read.add_argument("--artifact", help="OWNER/REPO[:WORKFLOW]")
@@ -472,7 +505,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     if args.mode == "read" and not (args.report or args.artifact):
         parser.error("read needs a report file or --artifact")
-    return {"measure": cmd_measure, "read": cmd_read, "check": cmd_check, "from-glance": cmd_from_glance}[args.mode](args)
+    return {"measure": cmd_measure, "read": cmd_read, "check": cmd_check, "from-glance": cmd_from_glance, "apply-glance": cmd_apply_glance}[args.mode](args)
 
 
 if __name__ == "__main__":
