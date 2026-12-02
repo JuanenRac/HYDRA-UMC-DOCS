@@ -21,7 +21,7 @@ Three modes (stdlib only, no third-party imports):
            difference of an exactly measured repository.
 
 Report format (schema 1):
-  {"schema": 1, "measured_in": "actions"|"local", "repos": {"NAME": {"count": 12, "method": "exact", "kinds": {"pytest": 12}}}}
+  {"schema": 1, "measured_in": "actions"|"local", "repos": {"NAME": {"count": 12, "method": "exact", "kinds": {"python": 12}, "exact_kinds": ["python"], "static": {"python": 12}}}}
 
 Examples:
   py -3 test_count_reader.py measure --workspace .. --out test-counts.json            (in Actions)
@@ -277,28 +277,37 @@ def detect(repo: Path) -> dict[str, object]:
     return kinds
 
 
-def measure_repo(repo: Path, spec: dict, allow_native: bool) -> dict:
+def measure_repo(repo: Path, spec: dict, allow_native: bool, only: set[str] | None = None) -> dict:
     kinds = detect(repo)
+    partial: list[str] = []
+    if only:
+        partial = sorted(set(kinds) - only)   # suites that exist but were not asked for: the total is then not the number a README adds up
+        kinds = {kind: native for kind, native in kinds.items() if kind in only}
     if spec.get("kinds"):
         kinds = {kind: kinds.get(kind) for kind in spec["kinds"]}
     parts: dict[str, int] = {}
-    exact = True
+    exact_kinds: list[str] = []
     for kind, native in kinds.items():
+        is_exact = True
         if kind == "python":
             found = count_python(repo, spec)
             if found is None:
-                found, exact = static_count(repo, "python"), False   # collection failed (a dependency is missing)
+                found, is_exact = static_count(repo, "python"), False   # collection failed (a dependency is missing)
         elif kind == "chost":
             found = static_count(repo, kind)
         else:
             found = native(repo) if native and allow_native else None
             if found is None:
-                found, exact = static_count(repo, kind), False
+                found, is_exact = static_count(repo, kind), False
         if found:
             parts[kind] = found
+            if is_exact:
+                exact_kinds.append(kind)
     if not parts:
         return {"count": None, "method": "unmeasured", "kinds": {}}
-    return {"count": sum(parts.values()), "method": "exact" if exact else "approx", "kinds": parts}
+    # "static": what a scan of the source says at the moment of the measure, so that a reader can follow later changes (measured + static now - static then)
+    static = {kind: static_count(repo, kind) or 0 for kind in parts}
+    return {"count": sum(parts.values()), "method": "exact" if len(exact_kinds) == len(parts) else "approx", "kinds": parts, "exact_kinds": exact_kinds, "static": static, **({"partial": partial} if partial else {})}
 
 
 # ---------------------------------------------------------------- modes
@@ -340,7 +349,7 @@ def cmd_measure(args) -> int:
     for name in names:
         repo = workspace / name
         if repo.is_dir():
-            report["repos"][name] = measure_repo(repo, spec.get(name, {}), allow_native)
+            report["repos"][name] = measure_repo(repo, spec.get(name, {}), allow_native, set(args.kinds.split(",")) if args.kinds else None)
             row = report["repos"][name]
             print(f"{name:<40} {row['count']!s:>7} {row['method']:<10} {row['kinds']}")
     if args.out:
@@ -418,7 +427,7 @@ def cmd_check(args) -> int:
         if args.repo and name not in args.repo:
             continue
         repo = workspace / name
-        if not repo.is_dir() or row["count"] is None:
+        if not repo.is_dir() or row["count"] is None or row.get("partial"):   # a partial row does not add up every suite: nothing to compare
             continue
         seen = []
         for readme in README_NAMES:
@@ -443,6 +452,7 @@ def main(argv: list[str] | None = None) -> int:
     measure.add_argument("--workspace", default="..")
     measure.add_argument("--repo", action="append", default=[])
     measure.add_argument("--spec")
+    measure.add_argument("--kinds", help="only these kinds of suite, comma separated (python,cargo,go,js,dart,kotlin,ctest,chost)")
     measure.add_argument("--glance", help="a glance.json: its tests.command entries choose the suites that each documented number adds up")
     measure.add_argument("--out")
     measure.add_argument("--native", action="store_true", help="also run the compiling counters outside Actions (not on a plain PC)")
