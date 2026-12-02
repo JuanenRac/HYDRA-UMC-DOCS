@@ -10,6 +10,7 @@ ICON = '🧊'
 COMMENT = 'The shared 3D meshes of STUDIO and SUITE, published once'
 BADGES = [('Language', 'Python%203.12%2B', 'blue'), ('Data', 'STL%20%7C%20GLB', 'blueviolet'), ('Integrity', 'SHA--256', '2ea44f')]
 NO_UI = True
+OWN_PROSE = ('overview', 'roadmap')  # written in this file, not read from prose files
 
 OVERVIEW = P(
     "**HYDRA-UMC-MESHES** is the home of the shared 3D meshes (STL and GLB) of the HYDRA-UMC desktop and web apps. The meshes are published once as a release package instead of being copied into each repository: the release `meshes-1` carries `hydra-umc-meshes-1.tgz`, an archive with every distinct mesh stored once. This repository holds only the manifest (`meshes.pack.json`), which lists the SHA-256 and the size of the archive and of each file, the checksum file (`SHA256SUMS.txt`) and the tool that checks that both agree.",
