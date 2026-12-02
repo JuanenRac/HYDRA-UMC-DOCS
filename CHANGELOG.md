@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **The test count of the SUITE follows its new check of the grouped menu** (79 offline verifiers).
+
 - **One reader for the number of tests:** `tools/test_count_reader.py` measures (in GitHub Actions), reads (the report of the last run) and checks the test counts; the weekly count workflow now keeps its report as an artifact and fails when the Tests badge or row of any README of the family differs from the measured number.
 - **The test count of the SUITE follows its new check of the next steps** (78 offline verifiers).
 
