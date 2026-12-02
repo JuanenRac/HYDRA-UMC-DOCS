@@ -101,6 +101,8 @@ jobs:
           python tools/check_test_counts.py --apply || true
           python tools/check_test_counts.py --apply || true
           python tools/make_glance.py --apply --repo HYDRA-UMC-DOCS --workspace .. || true
+          # the badge and the testing paragraph come from the readme sources, not from the glance table
+          python tools/make_readmes.py || true
           if git diff --quiet -- data/glance.json; then echo "No count changed."; exit 0; fi
           branch="test-counts"
           git config user.name "github-actions[bot]"
