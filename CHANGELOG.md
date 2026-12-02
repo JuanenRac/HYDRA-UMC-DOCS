@@ -2,6 +2,10 @@
 
 All notable changes to this project are documented here.
 
+## [Unreleased]
+
+- **The README of the iOS app tells how to get an unsigned build:** a short note in the eight languages in its Quick start about the manual *iOS unsigned build* workflow and how to sign the IPA with an own Apple ID in AltStore or Sideloadly.
+
 ## [0.1.7] - The test count of the SUITE follows its new check
 
 - **The simulated head answers the eight-byte form of the quick state:** `error_reason` and `clear_result` of `hydra_umc_docs.fake_urtc` add the bytes 6 and 7 of 0x111 that the protocol specification and the conformance vectors define, so every vector the head can answer is reproduced.
