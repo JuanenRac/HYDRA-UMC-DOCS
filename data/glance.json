@@ -174,9 +174,8 @@
     "HYDRA-UMC-COGNITIVE-NODE": {
       "hardware": "simulated",
       "tests": {
-        "count": 495,
-        "command": "python -m pytest -q tests",
-        "method": "exact"
+        "count": 509,
+        "command": "python -m pytest -q tests"
       },
       "rows": {
         "interface": "documented_tested",
@@ -321,9 +320,8 @@
     "HYDRA-UMC-EDITOR-STL": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 363,
-        "command": "python -m pytest tests -q",
-        "method": "exact"
+        "count": 373,
+        "command": "python -m pytest tests -q"
       },
       "rows": {
         "deployment": "release",
@@ -629,7 +627,7 @@
     "HYDRA-UMC-SEMANTIC-PLANNER": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 553,
+        "count": 578,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },
@@ -845,9 +843,8 @@
     "HYDRA-UMC-VLA-ENGINE": {
       "hardware": "simulated",
       "tests": {
-        "count": 481,
-        "command": "python -m pytest -q tests",
-        "method": "exact"
+        "count": 505,
+        "command": "python -m pytest -q tests"
       },
       "rows": {
         "interface": "documented_tested",
