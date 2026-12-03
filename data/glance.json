@@ -31,9 +31,8 @@
     "HYDRA-UMC-ANOMALY-DETECTOR": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 497,
-        "command": "python -m pytest -q tests",
-        "method": "exact"
+        "count": 587,
+        "command": "python -m pytest -q tests"
       },
       "rows": {
         "interface": "documented_tested",
@@ -263,9 +262,8 @@
     "HYDRA-UMC-DEVELOPER-NODE": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 158,
-        "command": "python -m pytest -q tests",
-        "method": "exact"
+        "count": 178,
+        "command": "python -m pytest -q tests"
       },
       "rows": {
         "interface": "documented_tested",
@@ -331,9 +329,8 @@
     "HYDRA-UMC-EDITOR-URDF": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 729,
-        "command": "python -m pytest tests -q",
-        "method": "exact"
+        "count": 740,
+        "command": "python -m pytest tests -q"
       },
       "rows": {
         "deployment": "release",
@@ -597,9 +594,8 @@
     "HYDRA-UMC-SAFETY-ZONES": {
       "hardware": "simulated",
       "tests": {
-        "count": 1416,
-        "command": "python -m pytest -q tests",
-        "method": "exact"
+        "count": 1448,
+        "command": "python -m pytest -q tests"
       },
       "rows": {
         "interface": "documented_tested",
@@ -726,9 +722,8 @@
     "HYDRA-UMC-SYNTHETIC-DATA-GEN": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 315,
-        "command": "python -m pytest -q tests",
-        "method": "exact"
+        "count": 376,
+        "command": "python -m pytest -q tests"
       },
       "rows": {
         "deployment": "release"
