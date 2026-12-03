@@ -262,7 +262,7 @@
     "HYDRA-UMC-DEVELOPER-NODE": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 177,
+        "count": 178,
         "command": "python -m pytest -q tests"
       },
       "rows": {
@@ -594,7 +594,7 @@
     "HYDRA-UMC-SAFETY-ZONES": {
       "hardware": "simulated",
       "tests": {
-        "count": 1444,
+        "count": 1448,
         "command": "python -m pytest -q tests"
       },
       "rows": {
