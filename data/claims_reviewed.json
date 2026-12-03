@@ -56,7 +56,6 @@
   },
   "HYDRA-UMC-BRIDGE-CNC": {
    "0bcbf52c8dd7": "Stopping or moving the machine by a remote order | Only , and reach CNCjs, only pause, abort and resume reach ",
-   "0d114bbf5ed3": "✅ Real shared safety gate: every observed job is re-evaluated through from 's , the same gate every sibling br",
    "31bcfcd5fa8f": "docs/CONTROLLER_EVIDENCE_BOUNDARY.md - what counts as real safety evidence and what the bridge refuses to infe",
    "8d34836e3024": "The controller always keeps trajectory, spindle and limit authority; the bridge only reports what the controll",
    "d3567bdd0683": "✅ Real fail-safe cell snapshot: 's checks E-STOP and door state *before* looking at anything the controller re",
@@ -79,7 +78,6 @@
    "dc29c82c031f": "✅ Real shared safety gate: every valid job is evaluated through from 's , the same gate every sibling bridge u"
   },
   "HYDRA-UMC-BRIDGE-PRINTER3D": {
-   "0d114bbf5ed3": "✅ Real shared safety gate: every observed job is re-evaluated through from 's , the same gate every sibling br",
    "2bbf5338c7ad": "Keeping the dependency surface to the Python standard library keeps the safety-relevant parsing minimal, audit"
   },
   "HYDRA-UMC-BRIDGE-ROS2": {
@@ -185,15 +183,12 @@
    "fb126b77df76": "<!-- ============================================================================= - Safety zones and E-STOP r"
   },
   "HYDRA-UMC-SDK": {
+   "119155ad83aa": "forty-four JSON Schema v1 contracts: capability, device descriptor, event envelope, health report, operation, ",
    "1ac4d0d4c921": "— the documentation and tooling hub of the ecosystem: architecture, interfaces, security baseline, capability ",
-   "1e05ddfc65bd": "Software | 🟢 | Complete for its purpose and stable; the honesty check of this README lists the known limits",
    "20ee4d7a4604": "— reproducible Raspberry Pi OS product layer for the CM5: read-only agent, validated config/profiles, WiFi fir",
    "2181f78316fe": "an authenticated API producer and consumer governed by this SDK's own contracts.",
    "614031a46b82": ", | - | the client certificate and key for a broker that demands mutual TLS; both are needed and they turn TLS",
-   "69381d120c8a": "Maturity | Established",
-   "77dca1b25dca": "Messaging contracts: carries a (0, 1 or 2) and describes one finished cycle ( , , , ), which the production re",
-   "8447085d4ad7": "forty-one JSON Schema v1 contracts: capability, device descriptor, event envelope, health report, operation, p",
-   "b761ff15474b": "Maturity Maturity established 2EA44F.svg"
+   "77dca1b25dca": "Messaging contracts: carries a (0, 1 or 2) and describes one finished cycle ( , , , ), which the production re"
   },
   "HYDRA-UMC-SEMANTIC-PLANNER": {
    "a90af17558fa": "Jump to: Overview · Architecture · Security & Safety · Configuration · Quick start · Testing · Repository Stru"
@@ -245,6 +240,7 @@
    "23c0cfbe617b": "The Ecosystem > Server Admin screen also sets who may use the local AI relay, whether the host information ask",
    "59c9f2c20044": "Safety limits: arming of the jog, the reservation rule and the jog and bed-temperature ceilings per robot mode",
    "661bc473eaa6": "Math: NumPy (4x4 homogeneous transforms for forward kinematics)",
+   "7c04f5c5e3ca": "Honesty check - what actually runs today: network discovery (concurrent subnet scan + real mDNS/Bonjour, ), th",
    "897914c21198": "An access option lowered by mistake (voice, MAVLink, Bluetooth, TLS...) | The Server Admin panel shows where e",
    "ffb361f293e0": "Safety limits"
   },
@@ -286,5 +282,18 @@
    "4b37d23f778f": "The official Wear OS channel enforces the same package name and signing certificate on Watch and phone, then c",
    "8bd79972daaf": "A Server security button asks the paired phone for it."
   }
- }
+ },
+ "log": [
+  {
+   "reviewer": "DOCS-6",
+   "commits": {
+    "HYDRA-UMC-SDK": "36162ffe9d5892ef2f31a6c19c877504bfcbb89e",
+    "HYDRA-UMC-SUITE": "1d9621fdc7d6071d123ff66cf9aee4238f06beba"
+   },
+   "added": [
+    "HYDRA-UMC-SDK:119155ad83aa",
+    "HYDRA-UMC-SUITE:7c04f5c5e3ca"
+   ]
+  }
+ ]
 }
