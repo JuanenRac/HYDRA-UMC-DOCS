@@ -38,4 +38,4 @@ jobs:
       - name: Measure the coverage
         run: |
           python -m coverage run --source=src -m pytest tests -q
-          python -m coverage report --skip-covered --fail-under=65 | tail -30
+          python -m coverage report --skip-covered --fail-under=94 | tail -30
