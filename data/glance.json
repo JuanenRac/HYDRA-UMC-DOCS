@@ -278,9 +278,8 @@
     "HYDRA-UMC-DOCS": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 329,
-        "command": "python -m pytest tests -q",
-        "method": "exact"
+        "count": 390,
+        "command": "python -m pytest tests -q"
       },
       "rows": {
         "deployment": "release"
@@ -864,9 +863,8 @@
     "HYDRA-UMC-VOICE-UI": {
       "hardware": "simulated",
       "tests": {
-        "count": 582,
-        "command": "python -m pytest -q tests",
-        "method": "exact"
+        "count": 631,
+        "command": "python -m pytest -q tests"
       },
       "rows": {
         "interface": "documented_tested",
