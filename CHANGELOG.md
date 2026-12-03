@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **Every README source is built in the eight languages by a test:** one test per repository source checks that its sections come out in each language, that none is empty or keeps a placeholder, and that the number of tests of the context is the one written. The measured test counts of the family are brought up to date.
+
 - **The README of the iOS app tells how to get an unsigned build:** a short note in the eight languages in its Quick start about the manual *iOS unsigned build* workflow and how to sign the IPA with an own Apple ID in AltStore or Sideloadly.
 
 ## [0.1.7] - The test count of the SUITE follows its new check
