@@ -722,9 +722,8 @@
     "HYDRA-UMC-SYNTHETIC-DATA-GEN": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 315,
-        "command": "python -m pytest -q tests",
-        "method": "exact"
+        "count": 376,
+        "command": "python -m pytest -q tests"
       },
       "rows": {
         "deployment": "release"
