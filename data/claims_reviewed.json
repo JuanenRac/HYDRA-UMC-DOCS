@@ -40,6 +40,7 @@
    "10859347df2c": "A token stolen from the phone | The sign-in token and the refresh token are kept with EncryptedSharedPreferenc",
    "447690b5357e": "Two-step sign-in ( , , , , ) - Settings → Security turns the second factor on for the signed-in account (the p",
    "4c02b8991167": "Every control command (Jog, Play and the server's global stop) is validated by the server using signed tokens,",
+   "5de3084458a4": "Honesty check - what actually runs today: the core business logic - Parol6 kinematics ( ), the settings-tree s",
    "87e72ccd6be2": "— iOS/iPadOS control app (Flutter) with real-time WebSocket sync; this app's direct iOS/iPadOS counterpart, sa",
    "902c960672f0": "— web control dashboard with real-time multi-robot 3D visualization; its own 3D viewport is embedded directly ",
    "925ac782fe00": "It also answers, read only, the security status of the server that the watch asks for (the options on a value ",
@@ -293,6 +294,15 @@
    "added": [
     "HYDRA-UMC-SDK:119155ad83aa",
     "HYDRA-UMC-SUITE:7c04f5c5e3ca"
+   ]
+  },
+  {
+   "reviewer": "JuanenRac",
+   "commits": {
+    "HYDRA-UMC-ANDROID-CONTROL": "6884036eb7a8110d4fea9871c5ab7d9c5d72e3a7"
+   },
+   "added": [
+    "HYDRA-UMC-ANDROID-CONTROL:5de3084458a4"
    ]
   }
  ]
