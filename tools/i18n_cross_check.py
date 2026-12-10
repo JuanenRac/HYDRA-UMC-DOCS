@@ -6,7 +6,7 @@
 # =============================================================================
 """Compare the language files of the HYDRA-UMC clients that sit next to this repository.
 
-Every client keeps its own format (STUDIO: JSON, SUITE: .lng, ANDROID-CONTROL and WATCH: strings.xml, IOS-CONTROL and DSI: .arb), so this tool reads
+Every client keeps its own format (STUDIO: JSON, SUITE: .lng, ANDROID-CONTROL and WATCH: strings.xml, IOS-CONTROL: JSON, DSI: .arb), so this tool reads
 them all into the same shape and reports two things:
 
 * keys that are missing or extra in any of the eight languages of one client (a failure, exit code 1);
@@ -74,7 +74,7 @@ def read_android(root: Path, repo: str) -> dict[str, dict[str, str]]:
 
 
 def read_arb(root: Path, repo: str) -> dict[str, dict[str, str]]:
-    """The `.arb` files of a Flutter client (HYDRA-UMC-IOS-CONTROL, HYDRA-UMC-DSI): the keys that start with `@` are descriptions."""
+    """The `.arb` files of a Flutter client (HYDRA-UMC-DSI): the keys that start with `@` are descriptions."""
     out: dict[str, dict[str, str]] = {}
     for lang in LANGS:
         path = root / repo / "lib" / "l10n" / f"app_{lang}.arb"
@@ -84,6 +84,17 @@ def read_arb(root: Path, repo: str) -> dict[str, dict[str, str]]:
                 if not key.startswith("@") and isinstance(value, str):
                     entries[key] = value
         out[lang] = entries
+    return out
+
+
+def read_swift(root: Path, repo: str) -> dict[str, dict[str, str]]:
+    """The language tables of the SwiftUI client (HYDRA-UMC-IOS-CONTROL): one JSON object of texts per language."""
+    folder = root / repo / "swiftui" / "Sources" / "HydraCore" / "Resources" / "i18n"
+    out: dict[str, dict[str, str]] = {}
+    for lang in LANGS:
+        path = folder / f"{lang}.json"
+        entries = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        out[lang] = {key: value for key, value in entries.items() if isinstance(value, str)}
     return out
 
 
@@ -99,7 +110,7 @@ def readers(root: Path) -> dict[str, dict[str, dict[str, str]]]:
     if (root / "HYDRA-UMC-WATCH").is_dir():
         found["watch"] = read_android(root, "HYDRA-UMC-WATCH")
     if (root / "HYDRA-UMC-IOS-CONTROL").is_dir():
-        found["ios"] = read_arb(root, "HYDRA-UMC-IOS-CONTROL")
+        found["ios"] = read_swift(root, "HYDRA-UMC-IOS-CONTROL")
     if (root / "HYDRA-UMC-DSI").is_dir():
         found["dsi"] = read_arb(root, "HYDRA-UMC-DSI")
     return found

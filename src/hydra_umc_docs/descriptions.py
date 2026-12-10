@@ -39,7 +39,7 @@ DESCRIPTIONS: dict[str, str] = {
     "HYDRA-UMC-MESHES": "The shared 3D meshes (STL and GLB) of STUDIO and SUITE, published once as a release package with a SHA-256 manifest.",
     "HYDRA-UMC-GATEWAY-INDUSTRIAL":"Integration hub for the industrial protocols, with a default-deny command allowlist, a concurrency limit and a timeout.",
     "HYDRA-UMC-HIL-BRIDGE": "Hardware-in-the-loop routing with an interlock that blocks commands to real hardware in the wrong mode.",
-    "HYDRA-UMC-IOS-CONTROL": "Flutter control app for iOS and iPadOS with a real-time WebSocket link to HYDRA-UMC-SERVER.",
+    "HYDRA-UMC-IOS-CONTROL": "SwiftUI control app for iOS and iPadOS with a real-time WebSocket link to HYDRA-UMC-SERVER.",
     "HYDRA-UMC-JOB-DISPATCHER": "Priority job queue with tool-aware routing, dependencies and de-duplication, over an HTTP API; optional SQLite persistence.",
     "HYDRA-UMC-LOCAL-TECHNICIAN": "Read-only diagnostic assistant with a fixed risk-level policy and tool allowlist; a retrieved document can never trigger a tool call.",
     "HYDRA-UMC-MQTT-BROKER": "Aedes-based MQTT broker with per-client authentication, topic ACLs, optional TLS and WebSocket listeners.",

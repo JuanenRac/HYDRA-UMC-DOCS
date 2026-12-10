@@ -130,8 +130,10 @@ def target_file(root: Path, target: str, lang: str) -> tuple[Path, Callable[[Pat
         repo = "HYDRA-UMC-ANDROID-CONTROL" if target == "android" else "HYDRA-UMC-WATCH"
         folder = "values" if lang == "en" else f"values-{lang}"
         return root / repo / "app" / "src" / "main" / "res" / folder / "strings.xml", _write_android
-    repo = "HYDRA-UMC-IOS-CONTROL" if target == "ios" else "HYDRA-UMC-DSI"
-    return root / repo / "lib" / "l10n" / f"app_{lang}.arb", _write_arb
+    if target == "ios":
+        # a table of the SwiftUI app is a JSON object with one text per line, which the writer of the .arb files handles as it is
+        return root / "HYDRA-UMC-IOS-CONTROL" / "swiftui" / "Sources" / "HydraCore" / "Resources" / "i18n" / f"{lang}.json", _write_arb
+    return root / "HYDRA-UMC-DSI" / "lib" / "l10n" / f"app_{lang}.arb", _write_arb
 
 
 def main(argv: list[str] | None = None) -> int:

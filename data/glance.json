@@ -381,19 +381,18 @@
       "hardware": "simulated",
       "target": "ios",
       "tests": {
-        "count": 723,
-        "command": "flutter test",
+        "count": 211,
+        "command": "swift test --package-path swiftui",
         "method": "exact"
       },
       "rows": {
         "interface": "documented_tested",
         "integration": "contract",
         "security": "host_tested",
-        "deployment": "release",
         "stop": "simulated",
         "access": "languages"
       },
-      "stop_test": "test/robot_view_model_stop_all_test.dart"
+      "stop_test": "swiftui/Tests/HydraCoreTests/StopTests.swift"
     },
     "HYDRA-UMC-JOB-DISPATCHER": {
       "hardware": "simulated",
