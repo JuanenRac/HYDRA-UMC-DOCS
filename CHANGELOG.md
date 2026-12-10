@@ -4,6 +4,7 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- The README sources of the updater and of the server say that the signature check of a downloaded commit and the hold of a global stop are on by default.
 - **Every README source is built in the eight languages by a test:** one test per repository source checks that its sections come out in each language, that none is empty or keeps a placeholder, and that the number of tests of the context is the one written. The measured test counts of the family are brought up to date.
 
 - **The README of the iOS app tells how to get an unsigned build:** a short note in the eight languages in its Quick start about the manual *iOS unsigned build* workflow and how to sign the IPA with an own Apple ID in AltStore or Sideloadly.
