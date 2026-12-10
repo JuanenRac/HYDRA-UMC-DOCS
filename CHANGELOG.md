@@ -4,6 +4,7 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- README sources follow the code: the bench record of HYDRA-UMC, its OS layer and its server; no development password or signing key in the server; the real-time bytes a held G-code sender may still send; motion supervision on by default in the ROS 2 bridge; anonymous OPC UA sessions off by default.
 - The README sources of the updater and of the server say that the signature check of a downloaded commit and the hold of a global stop are on by default.
 - **Every README source is built in the eight languages by a test:** one test per repository source checks that its sections come out in each language, that none is empty or keeps a placeholder, and that the number of tests of the context is the one written. The measured test counts of the family are brought up to date.
 

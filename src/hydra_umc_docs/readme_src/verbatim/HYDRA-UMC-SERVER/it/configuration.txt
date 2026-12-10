@@ -15,9 +15,9 @@ il che cambia il modello di minaccia da "solo LAN affidabile" a
   configurazione d'ambiente di `pm2`, `-e` di Docker...).
 - `NODE_ENV` - imposta `production` per qualsiasi deployment reale.
   Controlla i due fallback qui sotto (CORS aperto, valori di default
-  silenziosi) e attiva avvisi di avvio ben visibili se `JWT_SECRET` o
-  l'account seedato `admin`/`admin` sono ancora ai loro valori di
-  default. Non impostata (o qualsiasi altro valore) mantiene il
+  silenziosi) e attiva avvisi di avvio ben visibili. Senza `JWT_SECRET`
+  il server firma con una chiave casuale creata a ogni avvio e il primo
+  account riceve una password casuale mostrata una sola volta. Non impostata (o qualsiasi altro valore) mantiene il
   comportamento permissivo di sviluppo attuale.
 - `CORS_ALLOWED_ORIGINS` - lista separata da virgole di origini
   autorizzate a fare richieste cross-origin del browser verso questa API

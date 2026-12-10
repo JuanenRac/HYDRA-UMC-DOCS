@@ -14,8 +14,8 @@ threat model from "trusted LAN only" to "reachable by anyone" (see
   choice (systemd `Environment=`, `pm2`'s own env config, Docker `-e`, ...).
 - `NODE_ENV` - set to `production` for any real deployment. Gates the two
   fallbacks below (open CORS, silent defaults) and turns on loud startup
-  warnings if `JWT_SECRET` or the seeded `admin`/`admin` account are still
-  at their defaults. Unset (or anything else) keeps today's permissive
+  warnings. Unset, the server signs with a random key made at each start and
+  the first account gets a random password, printed once. Unset (or anything else) keeps today's permissive
   development behavior.
 - `CORS_ALLOWED_ORIGINS` - comma-separated list of origins allowed to make
   cross-origin browser requests to this API - the real case this matters

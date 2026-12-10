@@ -18,8 +18,9 @@ menace de "LAN de confiance uniquement" à "accessible par n'importe qui"
 - `NODE_ENV` - définissez `production` pour tout déploiement réel.
   Contrôle les deux comportements de repli ci-dessous (CORS ouvert,
   valeurs par défaut silencieuses) et active des avertissements de
-  démarrage bien visibles si `JWT_SECRET` ou le compte `admin`/`admin`
-  initial sont encore à leur valeur par défaut. Non définie (ou toute
+  démarrage bien visibles. Sans `JWT_SECRET`, le serveur signe avec une clé
+  aléatoire créée à chaque démarrage, et le premier compte reçoit un mot de
+  passe aléatoire affiché une seule fois. Non définie (ou toute
   autre valeur) conserve le comportement permissif de développement
   actuel.
 - `CORS_ALLOWED_ORIGINS` - liste d'origines séparées par des virgules

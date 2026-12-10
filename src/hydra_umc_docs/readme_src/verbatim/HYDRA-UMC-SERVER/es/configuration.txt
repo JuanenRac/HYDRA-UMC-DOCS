@@ -16,9 +16,10 @@ de "solo LAN de confianza" a "alcanzable por cualquiera" (ver
   systemd, la configuración de entorno de `pm2`, `-e` de Docker...).
 - `NODE_ENV` - define `production` para cualquier despliegue real.
   Controla las dos rutas de respaldo de abajo (CORS abierto, valores por
-  defecto silenciosos) y activa avisos de arranque bien visibles si
-  `JWT_SECRET` o la cuenta seedeada `admin`/`admin` siguen en su valor por
-  defecto. Sin definir (o con cualquier otro valor) mantiene el
+  defecto silenciosos) y activa avisos de arranque bien visibles. Sin
+  `JWT_SECRET` el servidor firma con una clave al azar creada en cada
+  arranque y la primera cuenta recibe una contraseña aleatoria que se
+  muestra una sola vez. Sin definir (o con cualquier otro valor) mantiene el
   comportamiento permisivo de desarrollo actual.
 - `CORS_ALLOWED_ORIGINS` - lista separada por comas de orígenes
   autorizados a hacer peticiones de navegador de origen cruzado a esta

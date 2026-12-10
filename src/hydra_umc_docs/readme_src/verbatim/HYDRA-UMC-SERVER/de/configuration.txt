@@ -17,9 +17,9 @@ von "nur vertrauenswürdiges LAN" zu "von jedem erreichbar" ändert (siehe
   `-e`, ...).
 - `NODE_ENV` - setzen Sie `production` für jedes reale Deployment.
   Steuert die beiden Fallbacks unten (offenes CORS, stille Standardwerte)
-  und aktiviert deutlich sichtbare Start-Warnungen, falls `JWT_SECRET`
-  oder das geseedete `admin`/`admin`-Konto noch auf ihren Standardwerten
-  stehen. Nicht gesetzt (oder jeder andere Wert) behält das heutige
+  und aktiviert deutlich sichtbare Start-Warnungen. Ohne `JWT_SECRET`
+  signiert der Server mit einem bei jedem Start zufällig erzeugten Schlüssel,
+  und das erste Konto erhält ein zufälliges, nur einmal angezeigtes Passwort. Nicht gesetzt (oder jeder andere Wert) behält das heutige
   permissive Entwicklungsverhalten bei.
 - `CORS_ALLOWED_ORIGINS` - kommagetrennte Liste von Ursprüngen, die
   Cross-Origin-Browseranfragen an diese API stellen dürfen - der reale
