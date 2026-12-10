@@ -4,6 +4,7 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **The measured test count of HYDRA-UMC-SUITE is 80:** it has one verifier more.
 - **The README source of the iOS app describes the SwiftUI app**, now the only one: its features, build, tests and limits in the eight languages. The language cross-check and alignment tools read its JSON tables.
 
 - README sources follow the code: the bench record of HYDRA-UMC, its OS layer and its server; no development password or signing key in the server; the real-time bytes a held G-code sender may still send; motion supervision on by default in the ROS 2 bridge; anonymous OPC UA sessions off by default.
