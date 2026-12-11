@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented here.
 
-## [Unreleased]
+## [0.1.8] - Current documentation of the update, the installers and the maturity ledger
 
 - **The measured test count of HYDRA-UMC-SUITE is 80:** it has one verifier more.
 - **The README source of the iOS app describes the SwiftUI app**, now the only one: its features, build, tests and limits in the eight languages. The language cross-check and alignment tools read its JSON tables.
