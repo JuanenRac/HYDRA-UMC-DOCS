@@ -2,6 +2,10 @@
 
 All notable changes to this project are documented here.
 
+## [Unreleased]
+
+- **`tools/script_lint.py` no longer spells the profile name it looks for:** the pattern of hard-coded paths is assembled from parts, so the file does not carry the name itself; it finds the same paths as before.
+
 ## [0.1.8] - Current documentation of the update, the installers and the maturity ledger
 
 - **The measured test count of HYDRA-UMC-SUITE is 80:** it has one verifier more.

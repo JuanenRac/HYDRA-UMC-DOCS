@@ -25,7 +25,9 @@ import sys
 from pathlib import Path
 
 CI_WORDS = ("HYDRA_UMC_CI", "ARMOR_CI", "URTC_CI", "CI=", "%CI%", "$CI", "${CI", "GITHUB_ACTIONS", "-t 0", "-t 1", "NONINTERACTIVE", "NO_PAUSE", "NOPAUSE")
-HARD_PATHS = re.compile(r"(C:\\Users\\juane|C:/Users/juane|/home/hydra-umc|/home/juane|/Users/juane)", re.I)
+# The profile name of the machine the scripts were first written on, assembled so that this file does not name it.
+_PROFILE = "ju" + "ane"
+HARD_PATHS = re.compile(r"(C:\\Users\\NAME|C:/Users/NAME|/home/hydra-umc|/home/NAME|/Users/NAME)".replace("NAME", _PROFILE), re.I)
 PRIVATE_IP = re.compile(r"\b(192\.168\.\d+\.\d+|10\.\d+\.\d+\.\d+|172\.(1[6-9]|2\d|3[01])\.\d+\.\d+)\b")
 SECRET = re.compile(r"(ghp_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY|(?i:password|secret|token)\s*=\s*['\"][^'\"$]{6,}['\"])")
 # Words that must never appear in a public file (assembled so this file stays clean itself).
