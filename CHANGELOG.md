@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **No workflow runs on a timer any more:** the scheduled triggers (and the notice sent to the central dashboard, where there was one) are removed, so GitHub Actions only works on the software of this repository when it changes or when a person starts it.
+
 - **`tools/script_lint.py` no longer spells the profile name it looks for:** the pattern of hard-coded paths is assembled from parts, so the file does not carry the name itself; it finds the same paths as before.
 
 ## [0.1.8] - Current documentation of the update, the installers and the maturity ledger

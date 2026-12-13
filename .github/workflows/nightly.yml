@@ -20,8 +20,6 @@
 name: HYDRA-UMC nightly family check
 
 on:
-  schedule:
-    - cron: "41 3 * * *"
   workflow_dispatch:
 
 permissions:

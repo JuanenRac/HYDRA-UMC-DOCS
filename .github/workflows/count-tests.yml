@@ -12,8 +12,6 @@
 name: HYDRA-UMC count the tests of the family
 
 on:
-  schedule:
-    - cron: "23 5 * * 1"
   workflow_dispatch:
 
 permissions:
