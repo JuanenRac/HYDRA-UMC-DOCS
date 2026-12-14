@@ -4,6 +4,10 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **The shared tool lock no longer names the removed workflow:** `tools/shared_tools.lock.json` drops `dashboard-dispatch.yml`, which is not part of the repository any more.
+
+- **README sources and catalogue brought up to date:** the SDK source counts forty-five contracts with the positions of the people in the cell, the safety zones and vision node sources carry the camera position notes in the eight languages, the server source says the bootstrap administrator is required on the first start, the project catalogue shows the current versions, and thirteen changed lines were read against the code and recorded as reviewed.
+
 - **No workflow runs on a timer any more:** the scheduled triggers (and the notice sent to the central dashboard, where there was one) are removed, so GitHub Actions only works on the software of this repository when it changes or when a person starts it.
 
 - **`tools/script_lint.py` no longer spells the profile name it looks for:** the pattern of hard-coded paths is assembled from parts, so the file does not carry the name itself; it finds the same paths as before.

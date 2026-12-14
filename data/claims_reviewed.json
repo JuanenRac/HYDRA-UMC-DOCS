@@ -27,6 +27,7 @@
    "ecd0a62c2932": "— real procedural 2D scene generator with YOLO/COCO annotation export."
   },
   "ELECTRO-HOBBY-3D-UPDATER": {
+   "249cf4e7b1f0": "EH3D projects are installed by EH3D-UPDATER (0.1.3 or later) from their signed releases into its own folder, s",
    "637cd34437ec": "Contributing, Security policy and Support.",
    "7c6d999c3b51": "Report a vulnerability privately: SECURITY.md."
   },
@@ -56,12 +57,12 @@
    "8f11f1484e2f": "is the bidirectional, high-level coordination boundary between HYDRA-UMC and an AGV/AMR (autonomous mobile rob"
   },
   "HYDRA-UMC-BRIDGE-CNC": {
+   "042587fc5827": ", | - | the hold of the sender ( for its lines, only the harmless real-time bytes passing, the count of held l",
    "0bcbf52c8dd7": "Stopping or moving the machine by a remote order | Only , and reach CNCjs, only pause, abort and resume reach ",
    "31bcfcd5fa8f": "docs/CONTROLLER_EVIDENCE_BOUNDARY.md - what counts as real safety evidence and what the bridge refuses to infe",
+   "79e0e4e7ca54": "answers the lines of a G-code sender with while the E-STOP is pressed, the door is open, the cell is or , or t",
    "8d34836e3024": "The controller always keeps trajectory, spindle and limit authority; the bridge only reports what the controll",
    "d3567bdd0683": "✅ Real fail-safe cell snapshot: 's checks E-STOP and door state *before* looking at anything the controller re",
-   "eb6e3ad347b8": ", | - | the hold of the sender ( for its lines, the real-time bytes always passing, the count of held lines) a",
-   "ecae9a3d3ac3": "answers the lines of a G-code sender with while the E-STOP is pressed, the door is open, the cell is or , or t",
    "ef864466b3de": "✅ Real GRBL serial transport: 's opens a real serial connection and queries GRBL's real-time status byte ( ); "
   },
   "HYDRA-UMC-BRIDGE-DROIDS": {
@@ -139,9 +140,10 @@
    "e986c5583a2a": "docs/INTERLOCK_CERTIFICATE.md - what the signed interlock certificate says and how it is checked"
   },
   "HYDRA-UMC-IOS-CONTROL": {
-   "47a046fc3f5b": ", , , | the state of the robots, the compute module (every 5 s), the safety limits of each model and the reser",
-   "5c07d00df153": "Two-step sign-in ( , , , ) - Settings → Two-step sign-in turns the second factor on for the signed-in account ",
-   "902c960672f0": "— web control dashboard with real-time multi-robot 3D visualization; its own 3D viewport is embedded directly "
+   "701bff0c4424": "Jump to: Overview · Architecture · Features · Security & Safety · Interfaces · Quick start · Testing · Trouble",
+   "902c960672f0": "— web control dashboard with real-time multi-robot 3D visualization; its own 3D viewport is embedded directly ",
+   "d0e686218e1c": "\"STOP not confirmed\" | Nothing answered the global STOP | Press it again; if it stays, use the physical emerge",
+   "e16585a02836": "What it never does: replace a physical emergency stop."
   },
   "HYDRA-UMC-JOB-DISPATCHER": {
    "a10bddc29c34": "It ensures that high-priority tasks (e.g., \"Emergency Defect Fix\") bypass the normal production flow, and coor",
@@ -184,12 +186,12 @@
    "fb126b77df76": "<!-- ============================================================================= - Safety zones and E-STOP r"
   },
   "HYDRA-UMC-SDK": {
-   "119155ad83aa": "forty-four JSON Schema v1 contracts: capability, device descriptor, event envelope, health report, operation, ",
    "1ac4d0d4c921": "— the documentation and tooling hub of the ecosystem: architecture, interfaces, security baseline, capability ",
    "20ee4d7a4604": "— reproducible Raspberry Pi OS product layer for the CM5: read-only agent, validated config/profiles, WiFi fir",
    "2181f78316fe": "an authenticated API producer and consumer governed by this SDK's own contracts.",
    "614031a46b82": ", | - | the client certificate and key for a broker that demands mutual TLS; both are needed and they turn TLS",
-   "77dca1b25dca": "Messaging contracts: carries a (0, 1 or 2) and describes one finished cycle ( , , , ), which the production re"
+   "77dca1b25dca": "Messaging contracts: carries a (0, 1 or 2) and describes one finished cycle ( , , , ), which the production re",
+   "db94260b4e22": "forty-five JSON Schema v1 contracts: capability, device descriptor, event envelope, health report, operation, "
   },
   "HYDRA-UMC-SEMANTIC-PLANNER": {
    "a90af17558fa": "Jump to: Overview · Architecture · Security & Safety · Configuration · Quick start · Testing · Repository Stru"
@@ -200,6 +202,7 @@
    "0f8f5e39b57b": "Only failed logins count towards the login limit above.",
    "2ec1d884e3ac": "Every route, the WebSocket message contract, authentication, and the per-client remote-access model are docume",
    "436aef625d16": "You own a domain pointing at this server - use Let's Encrypt (e.g. via Certbot) for a real, browser-trusted ce",
+   "4ce94e52b3a5": "Tokens signed with a known key | With the server refuses to start with an empty, example or short and, on the ",
    "5ba1506ccd7d": "Prometheus text: uptime, WebSocket clients, write latency, commands by type, authentication failures, host fig",
    "67fa74046fa8": "A signed-in client reads whether it is open, with its two limits, from (the card of the AI dashboard appears o",
    "6c9adaf43d5e": "See \"TLS / HTTPS\" below.",
@@ -241,8 +244,8 @@
    "23c0cfbe617b": "The Ecosystem > Server Admin screen also sets who may use the local AI relay, whether the host information ask",
    "59c9f2c20044": "Safety limits: arming of the jog, the reservation rule and the jog and bed-temperature ceilings per robot mode",
    "661bc473eaa6": "Math: NumPy (4x4 homogeneous transforms for forward kinematics)",
-   "7c04f5c5e3ca": "Honesty check - what actually runs today: network discovery (concurrent subnet scan + real mDNS/Bonjour, ), th",
    "897914c21198": "An access option lowered by mistake (voice, MAVLink, Bluetooth, TLS...) | The Server Admin panel shows where e",
+   "a39bdb5884fa": "Honesty check - what actually runs today: network discovery (concurrent subnet scan + real mDNS/Bonjour, ), th",
    "ffb361f293e0": "Safety limits"
   },
   "HYDRA-UMC-SYNTHETIC-DATA-GEN": {
@@ -263,7 +266,10 @@
    "fdd547e41c01": "none | the configuration of the routes below: URDF, freshness, limits, drift thresholds, log, data lake"
   },
   "HYDRA-UMC-UPDATER": {
-   "3317caf20481": ", , or requires a valid signature on the cloned commit"
+   "59901c4fc5b1": "More safety nets: one install or update at a time per workspace (lock file); a time limit on every git command",
+   "b14e27128ccb": "It needs a keyring on the machine that trusts the maintainer's key; a signed version train counts as the signa",
+   "b46512e2f3fe": "a valid signature is required on the cloned commit; , , or switches the check off",
+   "f6eadb4338a5": "Signature gate, on by default: a candidate's script is code the candidate brings with it, run here before anyt"
   },
   "HYDRA-UMC-VISION-NODE": {
    "db5e464672ce": "API limits: refuses frames above 8192x8192x4 or 64 MiB (and non-positive sizes) before reading the body, and m"
@@ -303,6 +309,33 @@
    },
    "added": [
     "HYDRA-UMC-ANDROID-CONTROL:5de3084458a4"
+   ]
+  },
+  {
+   "reviewer": "HYDRA-36",
+   "commits": {
+    "ELECTRO-HOBBY-3D-UPDATER": "9f9b2775110e718773a5e81e90e0eb3350846034",
+    "HYDRA-UMC-BRIDGE-CNC": "187472e8ad9d043c48a5e8dbee9df854b65b2f7a",
+    "HYDRA-UMC-IOS-CONTROL": "a01e8d0f29716cceca2c2f50ce34e54d3539243a",
+    "HYDRA-UMC-SDK": "4f1b82e793f2da57beac20a5d4c3a597e9209fcc",
+    "HYDRA-UMC-SERVER": "e1a7f05486661a8b2643081d4f945c42115d11c8",
+    "HYDRA-UMC-SUITE": "4b5c8d32eefbac92312e128f467f140c28de5bf1",
+    "HYDRA-UMC-UPDATER": "5a95bd2d72ed7be88892e4f3897158d8f6a618f0"
+   },
+   "added": [
+    "ELECTRO-HOBBY-3D-UPDATER:249cf4e7b1f0",
+    "HYDRA-UMC-BRIDGE-CNC:042587fc5827",
+    "HYDRA-UMC-BRIDGE-CNC:79e0e4e7ca54",
+    "HYDRA-UMC-IOS-CONTROL:701bff0c4424",
+    "HYDRA-UMC-IOS-CONTROL:d0e686218e1c",
+    "HYDRA-UMC-IOS-CONTROL:e16585a02836",
+    "HYDRA-UMC-SDK:db94260b4e22",
+    "HYDRA-UMC-SERVER:4ce94e52b3a5",
+    "HYDRA-UMC-SUITE:a39bdb5884fa",
+    "HYDRA-UMC-UPDATER:59901c4fc5b1",
+    "HYDRA-UMC-UPDATER:b14e27128ccb",
+    "HYDRA-UMC-UPDATER:b46512e2f3fe",
+    "HYDRA-UMC-UPDATER:f6eadb4338a5"
    ]
   }
  ]
