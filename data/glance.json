@@ -696,7 +696,7 @@
     "HYDRA-UMC-SUITE": {
       "hardware": "simulated",
       "tests": {
-        "count": 80,
+        "count": 82,
         "command": "python tools/run_offline_verifiers.py"
       },
       "rows": {

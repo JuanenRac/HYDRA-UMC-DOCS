@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **The measured test count of HYDRA-UMC-SUITE is 82:** it has two verifiers more, and its eight READMEs are rewritten from the glance data.
+
 - **The shared tool lock no longer names the removed workflow:** `tools/shared_tools.lock.json` drops `dashboard-dispatch.yml`, which is not part of the repository any more.
 
 - **README sources and catalogue brought up to date:** the SDK source counts forty-five contracts with the positions of the people in the cell, the safety zones and vision node sources carry the camera position notes in the eight languages, the server source says the bootstrap administrator is required on the first start, the project catalogue shows the current versions, and thirteen changed lines were read against the code and recorded as reviewed.
