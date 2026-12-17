@@ -80,7 +80,7 @@ The four kinds of evidence are kept apart on purpose (`HYDRA-UMC-SDK/docs/PROJEC
 | SUITE: discovery, REST and WebSocket, forward kinematics checked against STUDIO's, MJPEG cameras | Local, In use | Offline verify scripts and smoke tests against a running server and a real GPU context |
 | DSI: networking and state layers, six screens | Local | The Linux release build was launched under WSL2 on x86_64 only; never on the CM5's aarch64; the kiosk unit has never run on a real Linux machine |
 | ANDROID-CONTROL: kinematics, state, commands, voice relay, WebSocket, MJPEG parsing, update channel | Local | JVM and Robolectric tests. The Keystore-backed storage, the biometric prompt, the Bluetooth GATT transport and the hardware image decoder path are stated as not verified on a device in that README |
-| IOS-CONTROL | Local | Built and run on Windows with Flutter; an `.ipa` needs Xcode on a Mac, which the repository does not have |
+| IOS-CONTROL | Local | The SwiftUI app is checked by its macOS builds and tests in CI; an `.ipa` needs Xcode on a Mac, which the repository does not have, and the app has never run on an iPhone |
 | WATCH: haptic patterns, sync codec, relay policy | Local | JUnit on a plain JVM; nothing on a physical Wear OS watch. The wireless E-STOP and a direct link to the server are planned only |
 | EDITOR-URDF: parser, writer, DOF validation, kinematics, mesh resolution | Local | The pure-logic core is tested; the Qt and OpenGL layer is checked by hand |
 | EDITOR-STL, TOOL-CLI | Local | TOOL-CLI is a client of a live server and has a fixed exit-code contract; fleet-wide deploy and a live configuration apply are future work |
