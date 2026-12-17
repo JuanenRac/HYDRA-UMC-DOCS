@@ -4,6 +4,7 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **The shared project tool is refreshed:** `doctor` counts a CHANGELOG note written right under the version heading.
 - **The iOS app is described as SwiftUI, not Flutter:** the related-repository line of IOS-CONTROL in the README sources (eight languages, every repository that lists it) and its row in the capability matrix no longer say Flutter. Only the touch panel of the CM5 is still a Flutter app. The READMEs of the other repositories pick this up the next time they are generated.
 - **The measured test count of HYDRA-UMC-SUITE is 82:** it has two verifiers more, and its eight READMEs are rewritten from the glance data.
 
