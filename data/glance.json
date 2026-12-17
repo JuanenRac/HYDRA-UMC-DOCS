@@ -430,7 +430,7 @@
     "HYDRA-UMC-MESHES": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 70,
+        "count": 72,
         "command": "python -m pytest tests -q",
         "method": "exact"
       }
