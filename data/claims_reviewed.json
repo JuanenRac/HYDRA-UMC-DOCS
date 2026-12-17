@@ -5,7 +5,6 @@
    "018c6ccd3a3c": "none | The CA file that signed the broker's certificate: the connection is TLS and the certificate is verified",
    "03375205d534": "off | turns TLS on, verified against the system's trusted CAs",
    "0447539cee13": "Production Build",
-   "0a28eafebde8": "— iOS/iPadOS control app (Flutter) with real-time WebSocket sync.",
    "0d114bbf5ed3": "✅ Real shared safety gate: every observed job is re-evaluated through from 's , the same gate every sibling br",
    "1e05ddfc65bd": "Software | 🟢 | Complete for its purpose and stable; the honesty check of this README lists the known limits",
    "21c5810d1c26": "— web control dashboard with real-time multi-robot 3D visualization.",
@@ -13,6 +12,7 @@
    "2b29748e9dcd": ", | | who may use the local AI relay: is any signed-in account, only administrators",
    "416cfb6dbbca": "🔒 Security & Safety",
    "5b10e71477f5": "— real forward kinematics and joint-limit validation over a real URDF subset.",
+   "5f00f252f049": "— iOS/iPadOS control app (SwiftUI) with real-time WebSocket sync.",
    "69381d120c8a": "Maturity | Established",
    "7e8a01a27faf": "Safety Safety Fails Closed red.svg",
    "8a91cfb19016": "— the real headless backend (REST/WebSocket) every control client actually talks to; the authenticated ecosyst",
@@ -42,7 +42,7 @@
    "447690b5357e": "Two-step sign-in ( , , , , ) - Settings → Security turns the second factor on for the signed-in account (the p",
    "4c02b8991167": "Every control command (Jog, Play and the server's global stop) is validated by the server using signed tokens,",
    "5de3084458a4": "Honesty check - what actually runs today: the core business logic - Parol6 kinematics ( ), the settings-tree s",
-   "87e72ccd6be2": "— iOS/iPadOS control app (Flutter) with real-time WebSocket sync; this app's direct iOS/iPadOS counterpart, sa",
+   "712f53e1c8ef": "— iOS/iPadOS control app (SwiftUI) with real-time WebSocket sync; this app's direct iOS/iPadOS counterpart, sa",
    "902c960672f0": "— web control dashboard with real-time multi-robot 3D visualization; its own 3D viewport is embedded directly ",
    "925ac782fe00": "It also answers, read only, the security status of the server that the watch asks for (the options on a value ",
    "bbf77ca60c53": "Real-time Octal Vision ( , ) - Native MJPEG Streamer.",
@@ -117,7 +117,7 @@
   },
   "HYDRA-UMC-DSI": {
    "34b43b6beb3f": "Atomic command sync ( 's own ) - every write (play/pause/stop/jog/valve/pump/speed/vision) uses the real endpo",
-   "ab32386fc0e3": "— iOS/iPadOS control app (Flutter) with real-time WebSocket sync; speaks the exact same contract as this panel"
+   "92d8e49324e6": "— iOS/iPadOS control app (SwiftUI) with real-time WebSocket sync; speaks the exact same contract as this panel"
   },
   "HYDRA-UMC-EDITOR-STL": {
    "1cb6f37a914e": "Assembled view - robots, CNC, PnP and laser models open already assembled at their home pose (read from 's own",
@@ -240,12 +240,12 @@
    "ffb361f293e0": "Safety limits"
   },
   "HYDRA-UMC-SUITE": {
+   "0a77a7b9a85a": "Honesty check - what actually runs today: network discovery (concurrent subnet scan + real mDNS/Bonjour, ), th",
    "0e643317da09": "(hydra_suite_config.json) | path of the public key file and the switch (on by default) of the Ed25519 check of",
    "23c0cfbe617b": "The Ecosystem > Server Admin screen also sets who may use the local AI relay, whether the host information ask",
    "59c9f2c20044": "Safety limits: arming of the jog, the reservation rule and the jog and bed-temperature ceilings per robot mode",
    "661bc473eaa6": "Math: NumPy (4x4 homogeneous transforms for forward kinematics)",
    "897914c21198": "An access option lowered by mistake (voice, MAVLink, Bluetooth, TLS...) | The Server Admin panel shows where e",
-   "a39bdb5884fa": "Honesty check - what actually runs today: network discovery (concurrent subnet scan + real mDNS/Bonjour, ), th",
    "ffb361f293e0": "Safety limits"
   },
   "HYDRA-UMC-SYNTHETIC-DATA-GEN": {
@@ -336,6 +336,20 @@
     "HYDRA-UMC-UPDATER:b14e27128ccb",
     "HYDRA-UMC-UPDATER:b46512e2f3fe",
     "HYDRA-UMC-UPDATER:f6eadb4338a5"
+   ]
+  },
+  {
+   "reviewer": "documentation maintainer",
+   "commits": {
+    "HYDRA-UMC-ANDROID-CONTROL": "dccbc44b862c2b37ee445917d9a08d94abe815a6",
+    "HYDRA-UMC-DSI": "98b085558fda4898d0ebf9ee4f5ab495a35049ee",
+    "HYDRA-UMC-SUITE": "06fe40e8f52e508a4ced5482410397dbec4df7e0"
+   },
+   "added": [
+    "*:5f00f252f049",
+    "HYDRA-UMC-ANDROID-CONTROL:712f53e1c8ef",
+    "HYDRA-UMC-DSI:92d8e49324e6",
+    "HYDRA-UMC-SUITE:0a77a7b9a85a"
    ]
   }
  ]
