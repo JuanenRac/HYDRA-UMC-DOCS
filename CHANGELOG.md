@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+## [0.1.9] - README sources and catalogue up to date, the iOS app described as SwiftUI and no scheduled workflows
+
 - **The glance data and the reviewed claims follow the regenerated READMEs:** the measured test count of HYDRA-UMC-MESHES is 72, and the reviewed list holds the sentences that name the iOS app as SwiftUI and the verifier count of HYDRA-UMC-SUITE, so the nightly comparison of the family passes again.
 
 - **The shared project tool is refreshed:** `doctor` counts a CHANGELOG note written right under the version heading.
