@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **The README sources count ten access switches of the server, not nine:** the switch of the flash with a signed update manifest (`updateManifest.flashEnabled`, off by default) is listed next to the other nine in the sources of HYDRA-UMC-STUDIO, HYDRA-UMC-DSI and HYDRA-UMC-ANDROID-CONTROL, in the eight languages. The count was checked against the access options of the Android app, which reads and changes ten.
+
 ## [0.1.9] - README sources and catalogue up to date, the iOS app described as SwiftUI and no scheduled workflows
 
 - **The glance data and the reviewed claims follow the regenerated READMEs:** the measured test count of HYDRA-UMC-MESHES is 72, and the reviewed list holds the sentences that name the iOS app as SwiftUI and the verifier count of HYDRA-UMC-SUITE, so the nightly comparison of the family passes again.
