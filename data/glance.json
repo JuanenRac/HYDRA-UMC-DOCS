@@ -12,7 +12,7 @@
     "HYDRA-UMC-ANDROID-CONTROL": {
       "hardware": "in_use",
       "tests": {
-        "count": 900,
+        "count": 908,
         "command": "./gradlew testDebugUnitTest",
         "method": "exact"
       },
@@ -381,7 +381,7 @@
       "hardware": "simulated",
       "target": "ios",
       "tests": {
-        "count": 211,
+        "count": 224,
         "command": "swift test --package-path swiftui",
         "method": "exact"
       },
@@ -646,7 +646,7 @@
     "HYDRA-UMC-SERVER": {
       "hardware": "bench",
       "tests": {
-        "count": 1321,
+        "count": 1466,
         "command": "npm run test:unit",
         "method": "exact"
       },
@@ -664,7 +664,7 @@
     "HYDRA-UMC-STUDIO": {
       "hardware": "bench",
       "tests": {
-        "count": 2007,
+        "count": 2139,
         "command": "npm test",
         "method": "exact"
       },
@@ -696,7 +696,7 @@
     "HYDRA-UMC-SUITE": {
       "hardware": "simulated",
       "tests": {
-        "count": 82,
+        "count": 83,
         "command": "python tools/run_offline_verifiers.py"
       },
       "rows": {
