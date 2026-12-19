@@ -4,6 +4,10 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **The project catalogue carries the current versions of the family,** HYDRA-UMC-STUDIO 0.8.3.0 among them.
+
+- **The test count of HYDRA-UMC-STUDIO is the measured one, 2139:** the glance data says it and its README is rewritten from it.
+
 - **The README sources count ten access switches of the server, not nine:** the switch of the flash with a signed update manifest (`updateManifest.flashEnabled`, off by default) is listed next to the other nine in the sources of HYDRA-UMC-STUDIO, HYDRA-UMC-DSI and HYDRA-UMC-ANDROID-CONTROL, in the eight languages. The count was checked against the access options of the Android app, which reads and changes ten.
 
 ## [0.1.9] - README sources and catalogue up to date, the iOS app described as SwiftUI and no scheduled workflows
