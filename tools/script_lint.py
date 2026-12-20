@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
+# GPL-3.0-or-later - see LICENSE
 """Static linter for the .sh / .bat / .cmd scripts of every sibling repo.
 
 Read-only: it never runs a repo script. The only process it starts is

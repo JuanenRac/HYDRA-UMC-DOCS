@@ -1,3 +1,5 @@
+# Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
+# GPL-3.0-or-later - see LICENSE
 """The "Project status" traffic-light table: made from the manifest and the data file, eight languages, only the light in the State column."""
 import re
 

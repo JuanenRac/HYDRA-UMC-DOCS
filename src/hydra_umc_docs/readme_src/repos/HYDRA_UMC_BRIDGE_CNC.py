@@ -1,5 +1,5 @@
 # HYDRA-UMC-DOCS - readme_src/repos/HYDRA_UMC_BRIDGE_CNC.py
-# Copyright (C) 2026 JuanenRac (Electro Hobby 3D). GPL-3.0-or-later.
+# Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>. GPL-3.0-or-later.
 """What is specific to the README of HYDRA-UMC-BRIDGE-CNC; the layout, the header and the fixed sections are written by readme_universal.py."""
 from __future__ import annotations
 

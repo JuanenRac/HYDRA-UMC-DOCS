@@ -1,5 +1,5 @@
 # HYDRA-UMC-DOCS - readme_src/bridge_kit.py
-# Copyright (C) 2026 JuanenRac (Electro Hobby 3D). GPL-3.0-or-later.
+# Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>. GPL-3.0-or-later.
 """The sentences that the READMEs of the HYDRA-UMC bridges and of the other small Python services repeat, in the eight languages."""
 from __future__ import annotations
 

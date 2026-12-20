@@ -1,3 +1,5 @@
+# Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
+# GPL-3.0-or-later - see LICENSE
 """The reader of the test counts: it makes a report from glance.json and refuses a README that states another number."""
 import importlib.util
 import json

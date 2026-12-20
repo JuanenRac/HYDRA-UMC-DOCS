@@ -1,5 +1,5 @@
 # HYDRA-UMC-DOCS - readme_src/service_kit.py
-# Copyright (C) 2026 JuanenRac (Electro Hobby 3D). GPL-3.0-or-later.
+# Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>. GPL-3.0-or-later.
 """The parts of the README that the services, libraries and tools of the family share, in the eight languages, and the function that puts a source together.
 
 A source gives its role, its quick-start commands and its test command; the prose that the earlier README already had (overview, design, build, roadmap,
