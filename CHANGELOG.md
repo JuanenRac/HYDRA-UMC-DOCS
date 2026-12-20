@@ -4,6 +4,10 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- The project catalogue and the recorded test count of the server are up to date.
+
+- Dependabot proposes dependency updates once a week, grouped.
+
 - The name and e-mail of the author are now in the file headers.
 
 - **The project catalogue carries the current versions of the family,** HYDRA-UMC-STUDIO 0.8.3.0 among them.
