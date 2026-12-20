@@ -1,6 +1,6 @@
 # The screenshots of the READMEs: each repository that has a window or a web page lists its pictures in docs/screenshots.json (the pictures live in its
 # images/screenshots/), with a short name and a caption in the eight languages. The pictures are taken on a test bench with made-up sample data.
-# Copyright (C) 2026 JuanenRac (Electro Hobby 3D). GPL-3.0-or-later.
+# Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>. GPL-3.0-or-later.
 """``load(repo)`` reads and checks ``docs/screenshots.json``; ``section(lg, repo)`` is the body of the Screenshots section (the note, then a picture and its caption).
 
 The file is ``{"screens": [{"file": "overview.png", "alt": {<8 languages>}, "caption": {<8 languages>}}]}``. ``problems(repo)`` lists what is wrong: a language

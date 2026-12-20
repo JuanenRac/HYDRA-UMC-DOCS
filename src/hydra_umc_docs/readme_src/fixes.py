@@ -1,5 +1,5 @@
 # HYDRA-UMC-DOCS - readme_src/fixes.py
-# Copyright (C) 2026 JuanenRac (Electro Hobby 3D). GPL-3.0-or-later.
+# Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>. GPL-3.0-or-later.
 """Names of sections that the earlier READMEs quoted in their prose, mapped to the names the universal layout gives them, per language."""
 
 FIXES: dict[str, list[tuple[str, str]]] = {

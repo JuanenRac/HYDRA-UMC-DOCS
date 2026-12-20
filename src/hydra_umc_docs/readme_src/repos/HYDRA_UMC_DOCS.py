@@ -1,5 +1,5 @@
 # HYDRA-UMC-DOCS - readme_src/repos/HYDRA_UMC_DOCS.py
-# Copyright (C) 2026 JuanenRac (Electro Hobby 3D). GPL-3.0-or-later.
+# Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>. GPL-3.0-or-later.
 """What is specific to the README of HYDRA-UMC-DOCS.
 
 The words of the hub live in `readme_text.py` (one block per language) and the claim-hygiene sentences in `readme_claims_text.py`; the list of
