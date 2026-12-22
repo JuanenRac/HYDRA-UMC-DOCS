@@ -201,7 +201,7 @@
     "HYDRA-UMC-DASHBOARD-AI": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 297,
+        "count": 317,
         "command": "npm test",
         "method": "exact"
       },
@@ -234,7 +234,7 @@
     "HYDRA-UMC-DETECTION-HEF": {
       "hardware": "simulated",
       "tests": {
-        "count": 427,
+        "count": 464,
         "method": "exact"
       },
       "rows": {
@@ -438,7 +438,7 @@
     "HYDRA-UMC-MQTT-BROKER": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 303,
+        "count": 326,
         "command": "npm test",
         "method": "exact"
       },
@@ -453,7 +453,7 @@
     "HYDRA-UMC-MTCONNECT-ADAPTER": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 280,
+        "count": 317,
         "command": "npm test",
         "method": "exact"
       },
@@ -484,7 +484,7 @@
     "HYDRA-UMC-OPCUA-SERVER": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 315,
+        "count": 338,
         "command": "npm test",
         "method": "exact"
       },
@@ -755,7 +755,7 @@
     "HYDRA-UMC-TOOL-CLI": {
       "hardware": "simulated",
       "tests": {
-        "count": 300,
+        "count": 320,
         "command": "go test ./...",
         "method": "exact"
       },
@@ -845,7 +845,7 @@
     "HYDRA-UMC-VLA-ENGINE": {
       "hardware": "simulated",
       "tests": {
-        "count": 507,
+        "count": 592,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },
