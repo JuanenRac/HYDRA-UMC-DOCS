@@ -438,7 +438,7 @@
     "HYDRA-UMC-MQTT-BROKER": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 326,
+        "count": 330,
         "command": "npm test",
         "method": "exact"
       },
