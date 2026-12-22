@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **The recorded test counts of seven repositories are the measured ones:** HYDRA-UMC-MQTT-BROKER 330, HYDRA-UMC-OPCUA-SERVER 338, HYDRA-UMC-VLA-ENGINE 592 and HYDRA-UMC-DETECTION-HEF 464 in the glance data; HYDRA-UMC-DASHBOARD-AI 317, HYDRA-UMC-MTCONNECT-ADAPTER 317 and HYDRA-UMC-TOOL-CLI 320 follow.
+
 - The project catalogue and the recorded test count of the server are up to date.
 
 - Dependabot proposes dependency updates once a week, grouped.
