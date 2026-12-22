@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented here.
 
-## [Unreleased]
+## [0.2.0] - Current catalogue, measured test counts and contract count
 
 - **The README sources of HYDRA-UMC-SDK count 45 contracts in every language:** the German, French and Italian texts said 15 (the repository ships 45 JSON Schema contracts), and the eight READMEs are rewritten from the sources.
 
