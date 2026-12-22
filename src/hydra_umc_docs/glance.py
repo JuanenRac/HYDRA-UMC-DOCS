@@ -260,11 +260,11 @@ def _cell(text: str) -> str:
     return text.replace("|", "\\|").replace("\n", " ").strip()
 
 
-def stack_text(manifest: dict) -> str:
+def stack_text(manifest: dict, limit: int = MAX_STACK_ITEMS) -> str:
     technologies = [str(item) for item in manifest.get("technologies", []) if str(item).strip()]
     if not technologies:
         technologies = [str(manifest.get("stack", "")).strip()]
-    return " / ".join(technologies[:MAX_STACK_ITEMS])
+    return " / ".join(technologies[:limit])
 
 
 def target_key(manifest: dict, entry: dict) -> str | None:
@@ -288,7 +288,7 @@ def render_section(code: str, manifest: dict, entry: dict) -> str:
     if tests:
         command = tests.get("command")
         rows.append((labels["tests"], f"{tests['count']} (`{command}`)" if command else str(tests["count"])))
-    rows.append((labels["stack"], _cell(stack_text(manifest))))
+    rows.append((labels["stack"], _cell(stack_text(manifest, entry.get("stack_items", MAX_STACK_ITEMS)))))
     key = target_key(manifest, entry)
     if key:
         rows.append((labels["target"], TARGETS[code][key]))

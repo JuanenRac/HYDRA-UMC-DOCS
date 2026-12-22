@@ -896,6 +896,7 @@
       "stop_test": "app/src/test/java/com/hydraumc/watch/ServicesTest.kt"
     },
     "ELECTRO-HOBBY-3D-UPDATER": {
+      "stack_items": 7,
       "hardware": "not_applicable",
       "status": "own"
     }

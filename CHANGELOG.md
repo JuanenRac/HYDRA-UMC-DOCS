@@ -12,6 +12,8 @@ All notable changes to this project are documented here.
 
 - The recorded test count of HYDRA-UMC-STUDIO is the measured one, 2159.
 
+- The stack line of the general updater lists its seven items: a repository can set its own limit (`stack_items`) in the glance data.
+
 - Dependabot proposes dependency updates once a week, grouped.
 
 - The name and e-mail of the author are now in the file headers.
