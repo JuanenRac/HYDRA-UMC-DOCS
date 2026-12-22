@@ -10,6 +10,8 @@ All notable changes to this project are documented here.
 
 - The project catalogue and the recorded test count of the server are up to date.
 
+- The recorded test count of HYDRA-UMC-STUDIO is the measured one, 2159.
+
 - Dependabot proposes dependency updates once a week, grouped.
 
 - The name and e-mail of the author are now in the file headers.
