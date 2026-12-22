@@ -2,13 +2,17 @@
 
 All notable changes to this project are documented here.
 
-## [Unreleased]
+## [0.2.0] - Current catalogue, measured test counts and contract count
 
 - **The README sources of HYDRA-UMC-SDK count 45 contracts in every language:** the German, French and Italian texts said 15 (the repository ships 45 JSON Schema contracts), and the eight READMEs are rewritten from the sources.
 
 - **The recorded test counts of seven repositories are the measured ones:** HYDRA-UMC-MQTT-BROKER 330, HYDRA-UMC-OPCUA-SERVER 338, HYDRA-UMC-VLA-ENGINE 592 and HYDRA-UMC-DETECTION-HEF 464 in the glance data; HYDRA-UMC-DASHBOARD-AI 317, HYDRA-UMC-MTCONNECT-ADAPTER 317 and HYDRA-UMC-TOOL-CLI 320 follow.
 
 - The project catalogue and the recorded test count of the server are up to date.
+
+- The recorded test count of HYDRA-UMC-STUDIO is the measured one, 2159.
+
+- The stack line of the general updater lists its seven items: a repository can set its own limit (`stack_items`) in the glance data.
 
 - Dependabot proposes dependency updates once a week, grouped.
 
