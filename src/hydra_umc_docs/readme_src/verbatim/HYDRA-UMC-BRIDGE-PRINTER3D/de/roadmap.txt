@@ -2,4 +2,4 @@
 
 **Integrationsgrenze:** die native Drucker-Firmware (Klipper über Moonraker) behält jederzeit Bewegung, Heizelemente, thermischen Schutz und Maschinenverriegelungen; diese Brücke liest die Bereitschaft, sendet nur bereits sichere Befehle auf Auftragsebene (nie rohen G-Code) und steuert *Hilfs*-Roboterarbeit rund darum.
 
-**Noch offen:** die Brücke wurde noch nicht an einem echten Drucker, Hotend oder Roboter erprobt (nur gegen einen lokalen HTTP-Testserver) — ein erster Lauf an einem echten Drucker erfordert zuerst ein getestetes Druckerprofil und eine physische Sicherheitsprüfung; das Streamen von rohem G-Code ist bewusst nicht implementiert.
+**Noch offen:** ein festgehaltener, wiederholbarer Lauf an einem echten Drucker mit getestetem Druckerprofil und physischer Sicherheitsprüfung (der Betreuer hat über diese Brücke einen echten 3D-Drucker bewegt; die automatischen Tests nutzen nur einen lokalen HTTP-Testserver); das Streamen von rohem G-Code ist bewusst nicht implementiert.

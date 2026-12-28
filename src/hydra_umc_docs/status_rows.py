@@ -75,6 +75,15 @@ STATES: dict[str, dict[str, tuple[str, dict[str, str]]]] = {
             "CM5 のテストベンチで他のサービスと一緒に動作し、メッセージは SDK の共通契約に従います",
             "在 CM5 测试台上与其他服务一起运行，其消息遵循 SDK 的共享契约",
             "Funciona em conjunto com os outros serviços na bancada de testes da CM5 e as suas mensagens seguem os contratos partilhados do SDK")),
+        "contract_moved": ("orange", _l(
+            "Its messages and routes are checked against the shared contracts of the SDK; a real machine has been moved through it, with no recorded run of the whole ecosystem",
+            "Sus mensajes y rutas se comprueban contra los contratos compartidos del SDK; se ha movido una máquina real a través de él, sin prueba registrada del ecosistema completo",
+            "Seine Nachrichten und Routen werden gegen die gemeinsamen Verträge des SDK geprüft; darüber wurde eine echte Maschine bewegt, ohne festgehaltenen Lauf des ganzen Ökosystems",
+            "Ses messages et ses routes sont vérifiés par rapport aux contrats partagés du SDK ; une vraie machine a été déplacée par son intermédiaire, sans essai consigné de l'écosystème complet",
+            "I suoi messaggi e le sue rotte sono verificati rispetto ai contratti condivisi dell'SDK; attraverso di esso è stata mossa una macchina reale, senza una prova registrata dell'intero ecosistema",
+            "メッセージとルートは SDK の共通契約と照合しています。これを通して実機を動かしましたが、エコシステム全体としての実行記録はありません",
+            "其消息和路由已按 SDK 的共享契约进行检查；已通过它驱动过真实机器，但没有整个生态系统的运行记录",
+            "As suas mensagens e rotas são verificadas contra os contratos partilhados do SDK; foi movida uma máquina real através dele, sem execução registada do ecossistema completo")),
         "contract": ("yellow", _l(
             "Its messages and routes are checked against the shared contracts of the SDK; it has not run together with the real equipment",
             "Sus mensajes y rutas se comprueban contra los contratos compartidos del SDK; no ha funcionado junto con el equipo real",
@@ -305,6 +314,15 @@ STATES: dict[str, dict[str, tuple[str, dict[str, str]]]] = {
             "Alguns ecrãs estão traduzidos; a utilização com teclado e leitor de ecrã não foi testada")),
     },
     "protocol": {
+        "moved_machine": ("orange", _l(
+            "Speaks the protocol of its equipment; the maintainer has moved a real machine through it, and the automated tests use fakes and simulators only",
+            "Habla el protocolo de su equipo; el responsable ha movido una máquina real a través de él, y las pruebas automáticas usan solo dobles de prueba y simuladores",
+            "Spricht das Protokoll seines Geräts; der Betreuer hat darüber eine echte Maschine bewegt, und die automatischen Tests nutzen nur Attrappen und Simulatoren",
+            "Parle le protocole de son équipement ; le responsable a déplacé une vraie machine par son intermédiaire, et les tests automatiques n'utilisent que des doublures et des simulateurs",
+            "Parla il protocollo della sua apparecchiatura; il responsabile ha mosso una macchina reale attraverso di esso, e i test automatici usano solo simulatori e controfigure",
+            "機器のプロトコルを話します。保守者はこれを通して実機を動かしました。自動テストは代役とシミュレーターだけを使います",
+            "使用其设备的协议；维护者已通过它驱动过真实机器，自动测试只使用替身和模拟器",
+            "Fala o protocolo do seu equipamento; o responsável moveu uma máquina real através dele, e os testes automáticos usam só simuladores e dobles de teste")),
         "mock": ("orange", _l(
             "Speaks the protocol of its equipment; checked against fakes and simulators only, never against the real machine",
             "Habla el protocolo de su equipo; comprobado solo con dobles de prueba y simuladores, nunca con la máquina real",

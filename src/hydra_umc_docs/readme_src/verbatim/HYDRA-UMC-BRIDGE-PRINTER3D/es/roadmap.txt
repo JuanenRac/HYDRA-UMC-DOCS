@@ -2,4 +2,4 @@
 
 **Frontera de integración:** el firmware nativo de la impresora (Klipper vía Moonraker) conserva en todo momento el movimiento, los calefactores, la protección térmica y los enclavamientos de máquina; este puente lee la disponibilidad, envía solo comandos ya seguros de nivel de trabajo (nunca G-code en bruto) y regula el trabajo robótico *auxiliar* a su alrededor.
 
-**Todavía pendiente:** el puente aún no se ha probado con una impresora, un hotend ni un robot reales (solo con un servidor HTTP local de prueba): una primera ejecución con una impresora real requiere antes un perfil de impresora probado y una revisión de seguridad física; la transmisión de G-code en bruto no está implementada a propósito.
+**Todavía pendiente:** una ejecución registrada y repetible con una impresora real, con un perfil de impresora probado y una revisión de seguridad física (el responsable ha movido una impresora 3D real a través de este puente; las pruebas automáticas solo usan un servidor HTTP local de prueba); la transmisión de G-code en bruto no está implementada a propósito.
