@@ -133,6 +133,33 @@ STATES: dict[str, dict[str, tuple[str, dict[str, str]]]] = {
             "Aqui não há nada a proteger: sem acesso à rede, sem segredos e sem dados guardados")),
     },
     "deployment": {
+        "used": ("orange", _l(
+            "Published as a release and used for real by its maintainer; installing it on a clean machine is documented but not recorded",
+            "Publicado como release y usado de verdad por su responsable; instalarlo en un equipo limpio está documentado pero no consta",
+            "Als Release veröffentlicht und vom Betreuer wirklich benutzt; die Installation auf einem frischen Rechner ist dokumentiert, aber nicht vermerkt",
+            "Publié comme release et réellement utilisé par son responsable ; l'installation sur une machine propre est documentée mais non consignée",
+            "Pubblicato come release e usato davvero dal suo responsabile; l'installazione su una macchina pulita è documentata ma non registrata",
+            "リリースとして公開し、保守者が実際に使っています。新しい環境へのインストールは文書化されていますが記録はありません",
+            "已作为发布版本公开，并由维护者实际使用；在干净机器上安装有文档，但没有记录",
+            "Publicado como release e usado de verdade pelo seu responsável; instalá-lo numa máquina limpa está documentado mas não registado")),
+        "package_used": ("orange", _l(
+            "The published .deb package is used for real by the maintainer; an image built with HYDRA-UMC-OS-REBUILDER has not been used",
+            "El paquete .deb publicado se usa de verdad; una imagen generada con HYDRA-UMC-OS-REBUILDER no se ha usado",
+            "Das veröffentlichte .deb-Paket wird wirklich benutzt; ein mit HYDRA-UMC-OS-REBUILDER erzeugtes Image wurde nicht benutzt",
+            "Le paquet .deb publié est réellement utilisé ; une image construite avec HYDRA-UMC-OS-REBUILDER n'a pas été utilisée",
+            "Il pacchetto .deb pubblicato è usato davvero; un'immagine creata con HYDRA-UMC-OS-REBUILDER non è stata usata",
+            "公開している .deb パッケージは実際に使われています。HYDRA-UMC-OS-REBUILDER で作ったイメージは使われていません",
+            "已发布的 .deb 软件包在实际使用；用 HYDRA-UMC-OS-REBUILDER 生成的映像尚未使用过",
+            "O pacote .deb publicado é usado de verdade; uma imagem gerada com o HYDRA-UMC-OS-REBUILDER não foi usada")),
+        "apk_tried": ("orange", _l(
+            "A signed APK is published with each release; Bluetooth, the home screen widget and the STOP button have been tried on a real phone, the biometric prompt has not",
+            "Con cada release se publica un APK firmado; en un móvil real se han probado Bluetooth, el widget y el botón STOP, la petición biométrica no",
+            "Mit jedem Release wird ein signiertes APK veröffentlicht; auf einem echten Telefon wurden Bluetooth, das Widget und die STOP-Taste ausprobiert, die biometrische Abfrage nicht",
+            "Un APK signé est publié avec chaque release ; le Bluetooth, le widget et le bouton STOP ont été essayés sur un vrai téléphone, pas l'invite biométrique",
+            "Con ogni release viene pubblicato un APK firmato; su un telefono reale sono stati provati Bluetooth, il widget e il pulsante STOP, non la richiesta biometrica",
+            "リリースごとに署名付き APK を公開します。実際のスマートフォンで Bluetooth、ウィジェット、STOP ボタンは試しましたが、生体認証のプロンプトは試していません",
+            "每个发布版本都会发布已签名的 APK；已在真实手机上试过蓝牙、桌面小组件和 STOP 按钮，生物识别提示未试过",
+            "É publicado um APK assinado com cada release; num telemóvel real foram experimentados o Bluetooth, o widget e o botão STOP, o pedido biométrico não")),
         "cm5_service": ("yellow", _l(
             "Installed as a service on the CM5 test bench with its installer and unit; restarted on every update",
             "Instalado como servicio en el banco de pruebas de la CM5 con su instalador y su unidad; se reinicia en cada actualización",

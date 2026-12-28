@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- README sources in the eight languages: the safety box says which real machines motion commands have moved (a 3D printer and a pick and place machine) and that no stop is a safety function; status rows for the MQTT broker, the OS package and the Android app say what has really been used or tried.
+
 - **The README sources of HYDRA-UMC-ANDROID-CONTROL name the source files where they are now,** in all eight languages (honesty check, features and the two-step sign-in).
 
 ## [0.2.0] - Current catalogue, measured test counts and contract count
