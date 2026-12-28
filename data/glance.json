@@ -21,7 +21,7 @@
         "interface": "documented_tested",
         "integration": "contract",
         "security": "host_tested",
-        "deployment": "apk",
+        "deployment": "apk_tried",
         "updates": "apk",
         "stop": "simulated",
         "access": "languages"
@@ -446,7 +446,7 @@
         "interface": "documented_tested",
         "integration": "contract",
         "security": "host_tested",
-        "deployment": "release",
+        "deployment": "used",
         "operation": "metrics"
       }
     },
@@ -540,7 +540,7 @@
       "rows": {
         "integration": "contract",
         "security": "partial",
-        "deployment": "release",
+        "deployment": "package_used",
         "operation": "logs"
       }
     },
