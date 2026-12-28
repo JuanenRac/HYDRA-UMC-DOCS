@@ -2,4 +2,4 @@
 
 **Fronteira de integração:** o firmware nativo da impressora (Klipper através do Moonraker) mantém em todo o momento o movimento, os aquecedores, a proteção térmica e os interlocks da máquina; este bridge lê a prontidão, envia apenas comandos de nível de trabalho já seguros (nunca G-code em bruto) e regula o trabalho robótico *auxiliar* à sua volta.
 
-**Ainda por fazer:** o bridge ainda não foi exercitado contra uma impressora, um hotend ou um robô reais (só contra um servidor HTTP local de fixture): uma primeira execução numa impressora real continua a exigir primeiro um perfil de impressora testado e uma revisão de segurança física; o envio de G-code em bruto não está implementado, de propósito.
+**Ainda por fazer:** uma execução registada e repetível numa impressora real, com um perfil de impressora testado e uma revisão de segurança física (o responsável moveu uma impressora 3D real através deste bridge; os testes automáticos usam só um servidor HTTP local de fixture); o envio de G-code em bruto não está implementado, de propósito.

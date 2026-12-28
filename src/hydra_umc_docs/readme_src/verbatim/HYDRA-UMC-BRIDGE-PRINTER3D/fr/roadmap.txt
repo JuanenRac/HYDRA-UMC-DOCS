@@ -2,4 +2,4 @@
 
 **Frontière d'intégration :** le firmware natif de l'imprimante (Klipper via Moonraker) conserve à tout moment le mouvement, les chauffages, la protection thermique et les interverrouillages machine ; ce pont lit la disponibilité, n'envoie que des commandes de niveau tâche déjà sûres (jamais de G-code brut) et régule le travail robotique *auxiliaire* autour de cela.
 
-**Encore à venir :** le pont n'a pas encore été éprouvé sur une imprimante, un hotend ou un robot réels (seulement contre un serveur HTTP local de test) — un premier essai sur une imprimante réelle nécessite d'abord un profil d'imprimante testé et une revue de sécurité physique ; l'envoi de G-code brut en flux n'est volontairement pas implémenté.
+**Encore à venir :** un essai consigné et reproductible sur une imprimante réelle, avec un profil d'imprimante testé et une revue de sécurité physique (le responsable a déplacé une vraie imprimante 3D au moyen de ce pont ; les tests automatiques n'utilisent qu'un serveur HTTP local de test) ; l'envoi de G-code brut en flux n'est volontairement pas implémenté.

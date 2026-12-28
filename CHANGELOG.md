@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- READMEs: the safety note of every repository says which real machines have moved (a 3D printer and a pick and place machine, not a CNC or a laser), and the 3D printer and OpenPnP bridges say that the maintainer has moved a real machine through them.
+
 - The safety box of the HYDRA-UMC README says which real machines motion commands have moved, in the eight languages.
 
 - README sources in the eight languages: the safety box says which real machines motion commands have moved (a 3D printer and a pick and place machine) and that no stop is a safety function; status rows for the MQTT broker, the OS package and the Android app say what has really been used or tried.
