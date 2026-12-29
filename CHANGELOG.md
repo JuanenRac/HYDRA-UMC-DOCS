@@ -4,6 +4,7 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **Sample data:** the tests and examples use invented names and addresses.
 - A repository may give its own note above its screenshots (`note` in `docs/screenshots.json`), for pictures that were not taken on the test bench.
 - The lock of the shared tools records the current text of the shared files.
 - The project catalogue is regenerated: it lists the current version of every repository.
