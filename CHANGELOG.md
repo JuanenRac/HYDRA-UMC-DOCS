@@ -4,8 +4,6 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
-### Changed
-
 - The lock of the shared tools records the current text of the shared files.
 - The project catalogue is regenerated: it lists the current version of every repository.
 
