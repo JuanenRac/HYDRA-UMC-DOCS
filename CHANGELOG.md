@@ -4,6 +4,9 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- The lock of the shared tools records the current text of the shared files.
+- The project catalogue is regenerated: it lists the current version of every repository.
+
 - READMEs: the safety note of every repository says which real machines have moved (a 3D printer and a pick and place machine, not a CNC or a laser), and the 3D printer and OpenPnP bridges say that the maintainer has moved a real machine through them.
 
 - The safety box of the HYDRA-UMC README says which real machines motion commands have moved, in the eight languages.
