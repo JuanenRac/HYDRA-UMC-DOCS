@@ -91,3 +91,13 @@ def test_the_check_tool_wants_the_pictures_in_the_file_tree(tmp_path, capsys):
     (repo / "docs" / "structure.json").write_text('{"desc": "README banner and screenshots"}', encoding="utf-8")
     assert tool.main(["--repo", str(repo)]) == 0
     assert "SCREENSHOTS=PASS" in capsys.readouterr().out
+
+
+def test_a_repository_may_say_where_its_pictures_come_from(tmp_path):
+    repo = make_repo(tmp_path, [screen()], {"overview.png": PNG})
+    path = repo / "docs" / "screenshots.json"
+    assert shots.section("en", repo).startswith(shots.NOTE["en"])
+    path.write_text(json.dumps({"note": texts("note"), "screens": [screen()]}), encoding="utf-8")
+    assert shots.problems(repo) == [] and shots.section("es", repo).startswith("note es")
+    path.write_text(json.dumps({"note": {"en": "only"}, "screens": [screen()]}), encoding="utf-8")
+    assert any("'note' lacks" in problem for problem in shots.problems(repo))

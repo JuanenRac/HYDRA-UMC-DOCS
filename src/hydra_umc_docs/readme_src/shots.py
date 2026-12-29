@@ -3,6 +3,8 @@
 # Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>. GPL-3.0-or-later.
 """``load(repo)`` reads and checks ``docs/screenshots.json``; ``section(lg, repo)`` is the body of the Screenshots section (the note, then a picture and its caption).
 
+An optional ``"note"`` (8 languages) replaces the general note, for pictures that were not taken on the test bench.
+
 The file is ``{"screens": [{"file": "overview.png", "alt": {<8 languages>}, "caption": {<8 languages>}}]}``. ``problems(repo)`` lists what is wrong: a language
 missing, a file that does not exist or is not a PNG, a picture heavier than ``MAX_BYTES`` or more than ``MAX_SHOTS`` pictures.
 """
@@ -40,6 +42,12 @@ def read(repo: Path) -> list[dict[str, Any]] | None:
     return screens if isinstance(screens, list) else []
 
 
+def note(repo: Path, lg: str) -> str:
+    """The note above the pictures: the one the repository gives in this language, else the general one."""
+    own = json.loads((repo / RELATIVE).read_text(encoding="utf-8")).get("note")
+    return own[lg] if own else NOTE[lg]
+
+
 def problems(repo: Path) -> list[str]:
     """Everything that is wrong with the screenshots of a repository (an empty list when there are none or all is well)."""
     screens = read(repo)
@@ -48,6 +56,12 @@ def problems(repo: Path) -> list[str]:
     found: list[str] = []
     if not screens:
         found.append(f"{RELATIVE.as_posix()} lists no screens")
+    data = json.loads((repo / RELATIVE).read_text(encoding="utf-8"))
+    if isinstance(data, dict) and "note" in data:
+        own = data["note"]
+        missing = [lg for lg in LANGS if not isinstance(own, dict) or not str(own.get(lg, "")).strip()]
+        if missing:
+            found.append(f"'note' lacks {', '.join(missing)}")
     if len(screens) > MAX_SHOTS:
         found.append(f"{len(screens)} screenshots; at most {MAX_SHOTS}")
     seen: set[str] = set()
@@ -83,7 +97,7 @@ def section(lg: str, repo: Path) -> str:
     bad = problems(repo)
     if bad:
         raise ValueError(f"{repo.name}: screenshots: " + "; ".join(bad))
-    blocks = [NOTE[lg]]
+    blocks = [note(repo, lg)]
     for screen in read(repo) or []:
         blocks.append(f'<p align="center">\n  <img src="images/screenshots/{screen["file"]}" alt="{screen["alt"][lg]}" width="100%">\n</p>')
         blocks.append(f'<p align="center"><em>{screen["caption"][lg]}</em></p>')
