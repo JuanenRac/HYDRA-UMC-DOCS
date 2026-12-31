@@ -516,7 +516,7 @@
     "HYDRA-UMC-ORCHESTRATOR": {
       "hardware": "simulated",
       "tests": {
-        "count": 328,
+        "count": 363,
         "command": "cargo test",
         "method": "exact"
       },
