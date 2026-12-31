@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- README sources: the text that had been written by hand into the READMEs of the server, the orchestrator, the voice interface, the OPC UA server, the iOS app and the dashboard is now in the sources, in the eight languages: a confirmed spoken stop is carried out by the server, a mission reloaded mid-flight stays with its robot when the job dispatcher knows it, the OPC UA server needs Node.js 22.13, the iOS app lists the release of the global stop, and the dashboard says which `Host` it answers without `--allowed-host`.
+
 ## [0.2.1] - Current test counts, project versions and safety notes
 
 - The number of automated tests of the server (1563) in the At a glance data matches its README.

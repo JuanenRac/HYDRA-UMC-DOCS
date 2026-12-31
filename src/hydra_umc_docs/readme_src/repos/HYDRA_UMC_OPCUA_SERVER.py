@@ -12,7 +12,7 @@ NO_UI = True
 
 SPEC = {
     "stack": "node",
-    "req": "20",
+    "req": "22.13",
     "quick": [
         "npm install",
         "npm test",

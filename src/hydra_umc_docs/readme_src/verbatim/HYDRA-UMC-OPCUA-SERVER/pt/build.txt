@@ -1,5 +1,5 @@
 ### Requisitos
-- [Node.js](https://nodejs.org/) (v20 ou superior recomendado)
+- [Node.js](https://nodejs.org/) (v22.13 ou superior recomendado)
 - npm
 
 ### Instalação
