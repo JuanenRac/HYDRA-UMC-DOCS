@@ -78,7 +78,7 @@
     "HYDRA-UMC-BRIDGE-DROIDS": {
       "hardware": "simulated",
       "tests": {
-        "count": 333,
+        "count": 362,
         "command": "python tools/build_test.py",
         "method": "exact"
       },
@@ -109,7 +109,7 @@
     "HYDRA-UMC-BRIDGE-OPENPNP": {
       "hardware": "bench",
       "tests": {
-        "count": 319,
+        "count": 343,
         "command": "python tools/build_test.py",
         "method": "exact"
       },
@@ -143,7 +143,7 @@
     "HYDRA-UMC-BRIDGE-ROS2": {
       "hardware": "simulated",
       "tests": {
-        "count": 474,
+        "count": 481,
         "command": "python tools/build_test.py",
         "method": "exact"
       },
