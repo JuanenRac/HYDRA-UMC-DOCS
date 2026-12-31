@@ -143,7 +143,7 @@
     "HYDRA-UMC-BRIDGE-ROS2": {
       "hardware": "simulated",
       "tests": {
-        "count": 481,
+        "count": 491,
         "command": "python tools/build_test.py",
         "method": "exact"
       },
