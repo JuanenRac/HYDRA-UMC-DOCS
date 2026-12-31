@@ -61,7 +61,7 @@
     "HYDRA-UMC-BRIDGE-CNC": {
       "hardware": "simulated",
       "tests": {
-        "count": 397,
+        "count": 419,
         "command": "python tools/build_test.py",
         "method": "exact"
       },
@@ -126,7 +126,7 @@
     "HYDRA-UMC-BRIDGE-PRINTER3D": {
       "hardware": "bench",
       "tests": {
-        "count": 322,
+        "count": 358,
         "command": "python tools/build_test.py",
         "method": "exact"
       },
