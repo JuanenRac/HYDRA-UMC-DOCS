@@ -381,7 +381,7 @@
       "hardware": "simulated",
       "target": "ios",
       "tests": {
-        "count": 224,
+        "count": 248,
         "command": "swift test --package-path swiftui",
         "method": "exact"
       },
@@ -646,7 +646,7 @@
     "HYDRA-UMC-SERVER": {
       "hardware": "bench",
       "tests": {
-        "count": 1474,
+        "count": 1563,
         "command": "npm run test:unit",
         "method": "exact"
       },
