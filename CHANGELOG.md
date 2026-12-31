@@ -4,6 +4,10 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+## [0.2.1] - Current test counts, project versions and safety notes
+
+- The number of automated tests of the server (1563) in the At a glance data matches its README.
+- The number of automated tests of the iOS app in the At a glance data matches its README (248), and `swift test` is counted as a way of running tests.
 - The number of automated tests of the Suite (84), the OPC UA server (354) and the Studio (2212) in the At a glance data matches their READMEs.
 - The project catalogue lists the current version of every repository.
 - The recorded test counts in the glance data are the current ones, and the READMEs follow.

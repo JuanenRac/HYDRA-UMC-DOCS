@@ -159,7 +159,7 @@ def _tests_row(ui: dict, notes: dict, entry: dict) -> tuple[str, str, str]:
     return (ui["tests"], "yellow", notes["tests_unconfirmed"].format(n=tests["count"]))
 
 
-TEST_COMMANDS = ("pytest", "unittest", "cargo test", "cargo nextest", "go test", "gradlew", "gradle ", "npm test", "npm run test",
+TEST_COMMANDS = ("pytest", "unittest", "cargo test", "cargo nextest", "go test", "swift test", "gradlew", "gradle ", "npm test", "npm run test",
                  "vitest", "flutter test", "node --test", "ctest", "build_test", "ci_validate", "run_host_tests", "make test")
 
 
