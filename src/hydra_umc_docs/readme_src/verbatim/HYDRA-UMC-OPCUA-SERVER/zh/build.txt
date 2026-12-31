@@ -1,5 +1,5 @@
 ### 前提条件
-- [Node.js](https://nodejs.org/)（建议 v20 或更高版本）
+- [Node.js](https://nodejs.org/)（建议 v22.13 或更高版本）
 - npm
 
 ### 安装

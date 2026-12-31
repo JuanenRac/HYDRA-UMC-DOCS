@@ -31,7 +31,7 @@
     "HYDRA-UMC-ANOMALY-DETECTOR": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 673,
+        "count": 674,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },
@@ -47,7 +47,7 @@
     "HYDRA-UMC-BRIDGE-AMR": {
       "hardware": "simulated",
       "tests": {
-        "count": 297,
+        "count": 300,
         "command": "python tools/build_test.py",
         "method": "exact"
       },
@@ -78,7 +78,7 @@
     "HYDRA-UMC-BRIDGE-DROIDS": {
       "hardware": "simulated",
       "tests": {
-        "count": 362,
+        "count": 363,
         "command": "python tools/build_test.py",
         "method": "exact"
       },
@@ -109,7 +109,7 @@
     "HYDRA-UMC-BRIDGE-OPENPNP": {
       "hardware": "bench",
       "tests": {
-        "count": 343,
+        "count": 346,
         "command": "python tools/build_test.py",
         "method": "exact"
       },
@@ -126,7 +126,7 @@
     "HYDRA-UMC-BRIDGE-PRINTER3D": {
       "hardware": "bench",
       "tests": {
-        "count": 358,
+        "count": 360,
         "command": "python tools/build_test.py",
         "method": "exact"
       },
@@ -190,7 +190,7 @@
     "HYDRA-UMC-CONNECTOR-HUB": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 403,
+        "count": 409,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },
@@ -516,7 +516,7 @@
     "HYDRA-UMC-ORCHESTRATOR": {
       "hardware": "simulated",
       "tests": {
-        "count": 363,
+        "count": 371,
         "command": "cargo test",
         "method": "exact"
       },
@@ -617,7 +617,7 @@
     "HYDRA-UMC-SDK": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 1361,
+        "count": 1384,
         "command": "python -m unittest discover -s clients/python/tests",
         "method": "exact"
       },
@@ -863,7 +863,7 @@
     "HYDRA-UMC-VOICE-UI": {
       "hardware": "simulated",
       "tests": {
-        "count": 633,
+        "count": 702,
         "command": "python -m pytest -q tests",
         "method": "exact"
       },

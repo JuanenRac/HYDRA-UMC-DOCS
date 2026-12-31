@@ -1,5 +1,5 @@
 ### 必要条件
-- [Node.js](https://nodejs.org/)（v20 以上を推奨）
+- [Node.js](https://nodejs.org/)（v22.13 以上を推奨）
 - npm
 
 ### インストール
