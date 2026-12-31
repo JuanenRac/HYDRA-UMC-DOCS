@@ -4,6 +4,9 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- The number of automated tests of the anomaly detector (674), the AMR, droids, OpenPnP and 3D printer bridges (300, 363, 346, 360), the connector hub (409), the orchestrator (371), the SDK (1384) and the voice interface (702) is the one of their last run on GitHub.
+- README sources: the test numbers written inside the text of the anomaly detector, the UAV bridge, the connector hub and the HIL bridge follow the recorded count, and the SDK says the current numbers of its Go (43), TypeScript (190) and Rust (34) suites.
+
 - README sources: the text that had been written by hand into the READMEs of the server, the orchestrator, the voice interface, the OPC UA server, the iOS app and the dashboard is now in the sources, in the eight languages: a confirmed spoken stop is carried out by the server, a mission reloaded mid-flight stays with its robot when the job dispatcher knows it, the OPC UA server needs Node.js 22.13, the iOS app lists the release of the global stop, and the dashboard says which `Host` it answers without `--allowed-host`.
 
 ## [0.2.1] - Current test counts, project versions and safety notes
