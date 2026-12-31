@@ -484,7 +484,7 @@
     "HYDRA-UMC-OPCUA-SERVER": {
       "hardware": "not_applicable",
       "tests": {
-        "count": 346,
+        "count": 354,
         "command": "npm test",
         "method": "exact"
       },
