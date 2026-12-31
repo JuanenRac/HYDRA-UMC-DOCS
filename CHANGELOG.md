@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- The recorded test counts in the glance data are the current ones, and the READMEs follow.
+
 - The number of automated tests of the orchestrator in the At a glance data matches its README (363).
 - The number of automated tests of the ROS 2, droids and OpenPnP bridges in the At a glance data matches their READMEs (481, 362 and 343).
 - **Sample data:** the tests and examples use invented names and addresses.
