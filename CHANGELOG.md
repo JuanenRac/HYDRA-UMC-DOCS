@@ -4,6 +4,7 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- The number of automated tests of the Suite (84) and of the OPC UA server (346) in the At a glance data matches their READMEs.
 - The recorded test counts in the glance data are the current ones, and the READMEs follow.
 
 - The number of automated tests of the orchestrator in the At a glance data matches its README (363).
