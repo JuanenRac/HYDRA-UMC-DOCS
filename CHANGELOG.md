@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- README texts and At a glance data of HYDRA-UMC: the hardware statement is a bench setup (Nucleo/G474, no board of the design populated), not daily use.
+
 - README sources, 8 languages: the Studio kit texts say that HYDRA-UMC-STUDIO uses the kit, and the vision streamer quickstart serves its cameras with `stream serve-all --config cameras.json --port 8100`.
 - At a glance data: the number of automated tests of the ROS 2 bridge is the current one (491).
 - The number of automated tests of the anomaly detector (674), the AMR, droids, OpenPnP and 3D printer bridges (300, 363, 346, 360), the connector hub (409), the orchestrator (371), the SDK (1384) and the voice interface (702) is the one of their last run on GitHub.
