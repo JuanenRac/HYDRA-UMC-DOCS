@@ -8,4 +8,4 @@
 * 🧭 **Rundgänge:** der Zustand eines geführten Rundgangs und welche gesehen wurden; ein Rundgang startet nie von selbst, außer die Anwendung verlangt es, und wird erneut angeboten, wenn seine Version steigt.
 * 🌍 **Acht Sprachen:** die Fehler, die Tasten des Rundgangs und die Namen der Anmeldeereignisse in en, es, de, fr, it, ja, zh und pt (europäisches Portugiesisch).
 
-Das Kit zeichnet nichts: Ein React-Client bindet jeden seiner Speicher mit `useSyncExternalStore(store.subscribe, store.get)`. HYDRA-UMC-STUDIO ist der erste Client, der es nutzen soll, und nutzt es noch nicht; `docs/MIGRATION.md` listet, was es ersetzt und wie jeder Schritt geprüft wird.
+Das Kit zeichnet nichts: Ein React-Client bindet jeden seiner Speicher mit `useSyncExternalStore(store.subscribe, store.get)`. HYDRA-UMC-STUDIO ist der erste Client, der es nutzt; `docs/MIGRATION.md` listet, was es ersetzt und wie jeder Schritt geprüft wird.

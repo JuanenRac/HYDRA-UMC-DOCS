@@ -8,4 +8,4 @@
 * 🧭 **Visites :** l'état d'une visite guidée et celles qui ont été vues ; une visite ne démarre jamais seule sauf si l'application le demande, et elle est proposée de nouveau quand sa version monte.
 * 🌍 **Huit langues :** les erreurs, les boutons de la visite et les noms des événements de connexion en en, es, de, fr, it, ja, zh et pt (portugais du Portugal).
 
-Le kit ne dessine rien : un client React lie chacun de ses stores avec `useSyncExternalStore(store.subscribe, store.get)`. HYDRA-UMC-STUDIO est le premier client prévu pour l'utiliser et ne le consomme pas encore ; `docs/MIGRATION.md` liste ce qu'il remplace et comment chaque étape est vérifiée.
+Le kit ne dessine rien : un client React lie chacun de ses stores avec `useSyncExternalStore(store.subscribe, store.get)`. HYDRA-UMC-STUDIO est le premier client qui l'utilise ; `docs/MIGRATION.md` liste ce qu'il remplace et comment chaque étape est vérifiée.

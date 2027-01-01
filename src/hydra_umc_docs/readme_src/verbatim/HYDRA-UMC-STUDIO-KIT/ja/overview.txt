@@ -8,4 +8,4 @@
 * 🧭 **ツアー：** ガイドツアーの状態と、表示済みのツアー。アプリケーションが求めない限りツアーは自動で始まらず、バージョンが上がると再び提示されます。
 * 🌍 **8 言語：** エラー、ツアーのボタン、サインインイベントの名称を en、es、de、fr、it、ja、zh、pt（ポルトガルのポルトガル語）で提供します。
 
-このキットは何も描画しません。React クライアントは `useSyncExternalStore(store.subscribe, store.get)` で各ストアを結び付けます。HYDRA-UMC-STUDIO はこれを使うことを想定した最初のクライアントですが、まだ使っていません。`docs/MIGRATION.md` に、何を置き換えるか、各手順をどう確認するかを載せています。
+このキットは何も描画しません。React クライアントは `useSyncExternalStore(store.subscribe, store.get)` で各ストアを結び付けます。HYDRA-UMC-STUDIO がこれを使う最初のクライアントです。`docs/MIGRATION.md` に、何を置き換えるか、各手順をどう確認するかを載せています。

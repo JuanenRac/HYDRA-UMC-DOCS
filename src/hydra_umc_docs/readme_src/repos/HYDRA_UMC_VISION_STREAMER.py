@@ -23,7 +23,7 @@ SPEC = {
         "./run.sh config validate --config cameras.json",
         "./run.sh config gst --config cameras.json --camera cam0",
         "./run.sh config mediamtx --config cameras.json --out mediamtx.yml",
-        "./run.sh stream --config cameras.json"
+        "./run.sh stream serve-all --config cameras.json --port 8100"
     ],
     "test_cmd": "python -m pytest -q tests",
     "alt": "HYDRA-UMC-VISION-STREAMER architecture",

@@ -1,4 +1,4 @@
-**Honesty check - what actually runs today:** the session, the HTTP client, the address resolution, the connection-history parsers, the local preferences, the recent list, the tours and the texts are real and tested ({tests} tests passing), always against fakes of `fetch` and of the storage: nothing has run inside a real browser or against a real HYDRA-UMC-SERVER yet. HYDRA-UMC-STUDIO does not consume the kit yet, so no screen of any client uses it today. The guided tours are new code: no client has a tour to replace. See `CHANGELOG.md` for exactly what has shipped so far.
+**Honesty check - what actually runs today:** the session, the HTTP client, the address resolution, the connection-history parsers, the local preferences, the recent list, the tours and the texts are real and tested ({tests} tests passing), always against fakes of `fetch` and of the storage: these tests never run inside a real browser or against a real HYDRA-UMC-SERVER. HYDRA-UMC-STUDIO uses the kit for its sign-in session, addresses, connection history, local preferences and guided tours. See `CHANGELOG.md` for exactly what has shipped so far.
 
 ---
 

@@ -4,6 +4,7 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- README sources, 8 languages: the Studio kit texts say that HYDRA-UMC-STUDIO uses the kit, and the vision streamer quickstart serves its cameras with `stream serve-all --config cameras.json --port 8100`.
 - At a glance data: the number of automated tests of the ROS 2 bridge is the current one (491).
 - The number of automated tests of the anomaly detector (674), the AMR, droids, OpenPnP and 3D printer bridges (300, 363, 346, 360), the connector hub (409), the orchestrator (371), the SDK (1384) and the voice interface (702) is the one of their last run on GitHub.
 - README sources: the test numbers written inside the text of the anomaly detector, the UAV bridge, the connector hub and the HIL bridge follow the recorded count, and the SDK says the current numbers of its Go (43), TypeScript (190) and Rust (34) suites.
