@@ -1,7 +1,7 @@
 本プロジェクトは、同じ作者(JuanenRac / Electro Hobby 3D)による HYDRA-UMC ロボティクスエコシステムの一部です。リクエストが実はこの中のどれかについてのものである可能性があるため、知っておく価値があります。
 
 **直接関連**
-- **[HYDRA-UMC-STUDIO](https://github.com/JuanenRac/HYDRA-UMC-STUDIO)** — 複数ロボットのリアルタイム 3D 可視化を備えた Web 制御ダッシュボード ——このキットを使うことを想定した最初のクライアント（まだ使っていません）。
+- **[HYDRA-UMC-STUDIO](https://github.com/JuanenRac/HYDRA-UMC-STUDIO)** — 複数ロボットのリアルタイム 3D 可視化を備えた Web 制御ダッシュボード ——このキットの最初のクライアント。
 - **[HYDRA-UMC-SERVER](https://github.com/JuanenRac/HYDRA-UMC-SERVER)** — HTTP クライアントと接続履歴の読み取りが対象としている、画面を持たないバックエンド（REST/WebSocket）。
 
 **エコシステムの他のプロジェクト**

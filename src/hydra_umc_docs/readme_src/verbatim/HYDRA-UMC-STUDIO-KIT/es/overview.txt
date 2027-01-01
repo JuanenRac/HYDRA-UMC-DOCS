@@ -8,4 +8,4 @@
 * 🧭 **Recorridos:** el estado de un recorrido guiado y cuáles se han visto; un recorrido nunca empieza solo salvo que la aplicación lo pida, y se ofrece de nuevo cuando sube su versión.
 * 🌍 **Ocho idiomas:** los errores, los botones del recorrido y los nombres de los eventos de inicio de sesión en en, es, de, fr, it, ja, zh y pt (portugués de Portugal).
 
-El kit no dibuja nada: un cliente React enlaza cualquiera de sus almacenes con `useSyncExternalStore(store.subscribe, store.get)`. HYDRA-UMC-STUDIO es el primer cliente pensado para usarlo y todavía no lo consume; `docs/MIGRATION.md` enumera qué sustituye y cómo se comprueba cada paso.
+El kit no dibuja nada: un cliente React enlaza cualquiera de sus almacenes con `useSyncExternalStore(store.subscribe, store.get)`. HYDRA-UMC-STUDIO es el primer cliente que lo usa; `docs/MIGRATION.md` enumera qué sustituye y cómo se comprueba cada paso.

@@ -8,4 +8,4 @@
 * 🧭 **Tour:** lo stato di un tour guidato e quali sono stati visti; un tour non parte mai da solo a meno che l'applicazione lo chieda, e viene riproposto quando la sua versione sale.
 * 🌍 **Otto lingue:** gli errori, i pulsanti del tour e i nomi degli eventi di accesso in en, es, de, fr, it, ja, zh e pt (portoghese del Portogallo).
 
-Il kit non disegna nulla: un client React collega ciascuno dei suoi store con `useSyncExternalStore(store.subscribe, store.get)`. HYDRA-UMC-STUDIO è il primo client pensato per usarlo e non lo consuma ancora; `docs/MIGRATION.md` elenca cosa sostituisce e come si verifica ogni passo.
+Il kit non disegna nulla: un client React collega ciascuno dei suoi store con `useSyncExternalStore(store.subscribe, store.get)`. HYDRA-UMC-STUDIO è il primo client che lo usa; `docs/MIGRATION.md` elenca cosa sostituisce e come si verifica ogni passo.

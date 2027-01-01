@@ -8,4 +8,4 @@ O **HYDRA-UMC-STUDIO-KIT** é um pequeno pacote TypeScript sem framework e sem d
 * 🧭 **Visitas:** o estado de uma visita guiada e quais já foram vistas; uma visita nunca começa sozinha a não ser que a aplicação o peça, e volta a ser oferecida quando a sua versão sobe.
 * 🌍 **Oito idiomas:** os erros, os botões da visita e os nomes dos eventos de início de sessão em en, es, de, fr, it, ja, zh e pt (português de Portugal).
 
-O kit não desenha nada: um cliente React liga qualquer um dos seus stores com `useSyncExternalStore(store.subscribe, store.get)`. O HYDRA-UMC-STUDIO é o primeiro cliente pensado para o usar e ainda não o consome; `docs/MIGRATION.md` lista o que substitui e como cada passo se verifica.
+O kit não desenha nada: um cliente React liga qualquer um dos seus stores com `useSyncExternalStore(store.subscribe, store.get)`. O HYDRA-UMC-STUDIO é o primeiro cliente que o usa; `docs/MIGRATION.md` lista o que substitui e como cada passo se verifica.

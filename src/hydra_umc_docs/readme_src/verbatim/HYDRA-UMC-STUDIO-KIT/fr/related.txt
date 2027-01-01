@@ -1,7 +1,7 @@
 Ce projet fait partie de l'écosystème robotique HYDRA-UMC du même auteur (JuanenRac / Electro Hobby 3D). Bon à savoir, car une demande pourrait en réalité concerner l'un de ceux-ci plutôt que ce dépôt.
 
 **Directement Liés**
-- **[HYDRA-UMC-STUDIO](https://github.com/JuanenRac/HYDRA-UMC-STUDIO)** — tableau de bord web de contrôle avec visualisation 3D temps réel de plusieurs robots — le premier client prévu pour consommer ce kit (pas encore).
+- **[HYDRA-UMC-STUDIO](https://github.com/JuanenRac/HYDRA-UMC-STUDIO)** — tableau de bord web de contrôle avec visualisation 3D temps réel de plusieurs robots — le premier client de ce kit.
 - **[HYDRA-UMC-SERVER](https://github.com/JuanenRac/HYDRA-UMC-SERVER)** — le backend sans interface (REST/WebSocket) pour lequel sont écrits le client HTTP et les lectures de l'historique des connexions.
 
 **Fait Également Partie de l'Écosystème**

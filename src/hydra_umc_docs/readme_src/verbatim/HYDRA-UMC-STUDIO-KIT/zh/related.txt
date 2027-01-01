@@ -1,7 +1,7 @@
 本项目是同一作者(JuanenRac / Electro Hobby 3D)打造的 HYDRA-UMC 机器人生态系统的一部分。值得了解,因为某个请求实际上可能是关于这些项目之一,而非本仓库本身。
 
 **直接相关**
-- **[HYDRA-UMC-STUDIO](https://github.com/JuanenRac/HYDRA-UMC-STUDIO)** — 具备多机器人实时 3D 可视化的 Web 控制面板 ——第一个打算使用该工具包的客户端（目前尚未使用）。
+- **[HYDRA-UMC-STUDIO](https://github.com/JuanenRac/HYDRA-UMC-STUDIO)** — 具备多机器人实时 3D 可视化的 Web 控制面板 ——该工具包的第一个客户端。
 - **[HYDRA-UMC-SERVER](https://github.com/JuanenRac/HYDRA-UMC-SERVER)** — HTTP 客户端和连接历史读取所面向的无界面后端（REST/WebSocket）。
 
 **生态系统中的其他项目**

@@ -8,4 +8,4 @@
 * 🧭 **导览：** 导览的状态以及哪些已经看过；除非应用程序要求，导览绝不会自动开始，版本提高后会再次提供。
 * 🌍 **八种语言：** 错误信息、导览按钮和登录事件名称，提供 en、es、de、fr、it、ja、zh 和 pt（葡萄牙的葡萄牙语）。
 
-该工具包不绘制任何界面：React 客户端用 `useSyncExternalStore(store.subscribe, store.get)` 绑定其中任意一个存储。HYDRA-UMC-STUDIO 是第一个打算使用它的客户端，目前尚未使用；`docs/MIGRATION.md` 列出了它将替换什么，以及每一步如何检查。
+该工具包不绘制任何界面：React 客户端用 `useSyncExternalStore(store.subscribe, store.get)` 绑定其中任意一个存储。HYDRA-UMC-STUDIO 是第一个使用它的客户端；`docs/MIGRATION.md` 列出了它将替换什么，以及每一步如何检查。
