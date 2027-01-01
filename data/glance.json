@@ -1,10 +1,10 @@
 {
   "repos": {
     "HYDRA-UMC": {
-      "hardware": "in_use",
+      "hardware": "bench",
       "target": "board",
       "tests": {
-        "count": 1781,
+        "count": 1793,
         "command": "python -m unittest discover -s tests -p 'test_*.py'",
         "method": "exact"
       }
