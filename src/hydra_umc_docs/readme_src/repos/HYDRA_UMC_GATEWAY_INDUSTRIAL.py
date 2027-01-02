@@ -17,6 +17,8 @@ SPEC = {
         "npm install",
         "npm test",
         "npm run build",
+        '# the gateway does not start without a secret (PowerShell: $env:GATEWAY_JWT_SECRET="<32+ random characters>")',
+        'export GATEWAY_JWT_SECRET="$(openssl rand -hex 32)"',
         "npm start"
     ],
     "test_cmd": "npm test",

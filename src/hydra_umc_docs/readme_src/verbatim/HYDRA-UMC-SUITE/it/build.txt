@@ -20,7 +20,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Si avvia massimizzata con un minimo di 1280x720 (secondo la stessa
+Si avvia massimizzata con un minimo di 1280x800 (secondo la stessa
 specifica di design di questa app) - premi **F11** per alternare tra
 schermo intero e una normale finestra massimizzata in qualsiasi momento,
 così non ti intrappola mai realmente senza una via d'uscita. Usa il

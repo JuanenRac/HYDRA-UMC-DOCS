@@ -2,7 +2,7 @@ Erfordert die Rust-Toolchain (`cargo`/`rustc`, Installation via [rustup](https:/
 
 ```bash
 # Linux / macOS
-./build.sh   # `cargo test` ({tests} Tests), dann `cargo build --release`
+./build.sh   # `cargo test` (299 Tests), dann `cargo build --release`
 ./run.sh     # führt target/release/hydra-umc-hil-bridge aus, gibt Name + Version + Rolle aus
 ```
 
@@ -18,7 +18,7 @@ Die echten Subbefehle `route` und `mirror`:
 
 ```bash
 ./run.sh route --mode real --joint shoulder --position 0.5 --clear-distance 2.0
-# SENT: routed to real HYDRA-UMC controller
+# SENT: recorded only, no controller is connected (nothing moved)
 
 ./run.sh route --mode real --joint shoulder --position 0.5
 # BLOCKED: safety interlock refused to forward to real hardware (no twin risk report: a real command is not forwarded without one)
@@ -32,10 +32,10 @@ Die echten Subbefehle `route` und `mirror`:
 ./run.sh mirror --joint elbow --position -0.3
 # MIRRORED: joint 'elbow' = -0.300000 shadowed into the twin
 
-./run.sh route --mode real --joint shoulder --position 0.5 --transport-timeout-ms 100 --transport-latency-ms 500
+./run.sh route --mode real --joint shoulder --position 0.5 --clear-distance 2.0 --transport-timeout-ms 100 --transport-latency-ms 500
 # TRANSPORT FAILURE: command was not confirmed delivered (transport timed out after 100ms)
 
-./run.sh route --mode real --joint shoulder --position 0.5 --transport-disconnected
+./run.sh route --mode real --joint shoulder --position 0.5 --clear-distance 2.0 --transport-disconnected
 # TRANSPORT FAILURE: command was not confirmed delivered (transport is disconnected)
 ```
 
@@ -49,8 +49,9 @@ Dieselbe Routing-/Spiegel-Logik ist auch über echtes HTTP JSON erreichbar:
 # [hil-bridge] POST /route, POST /mirror, GET /stats
 
 curl -X POST http://127.0.0.1:8113/route \
-    -d '{"mode":"real","joint":"shoulder","position":1.0,"risk":{"collision_imminent":true,"distance_m":0.02}}'
-# {"BlockedByInterlock":{"reason":"twin reports imminent collision at 0.020m"}}
+    -H 'Content-Type: application/json' \
+    -d '{"mode":"simulation","joint":"shoulder","position":1.0}'
+# "SentSimulation"
 ```
 
 Siehe [`docs/CLI_REFERENCE.md`](docs/CLI_REFERENCE.md) für den vollständigen Anfrage-/Antwort-Vertrag von `POST /route`/`POST /mirror`/`GET /stats` - dieselbe Binärdatei, die die `systemd/hydra-umc-hil-bridge.service`-Unit auf einer eingesetzten CM5 ausführt.

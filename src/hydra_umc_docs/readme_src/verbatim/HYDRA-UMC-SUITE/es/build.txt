@@ -20,7 +20,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Arranca maximizada con un mínimo de 1280x720 (según la propia
+Arranca maximizada con un mínimo de 1280x800 (según la propia
 especificación de diseño de esta app) - pulsa **F11** para alternar entre
 pantalla completa y una ventana maximizada normal en cualquier momento, así
 que nunca te deja realmente atrapado sin una vía de escape. Usa el panel

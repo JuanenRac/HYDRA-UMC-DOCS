@@ -20,7 +20,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Startet maximiert mit einem Minimum von 1280x720 (gemäß der eigenen
+Startet maximiert mit einem Minimum von 1280x800 (gemäß der eigenen
 Design-Spezifikation dieser App) - drücke jederzeit **F11**, um zwischen
 Vollbild und einem normalen maximierten Fenster zu wechseln, sodass sie
 dich nie wirklich ohne Fluchtweg gefangen hält. Verwende das Panel

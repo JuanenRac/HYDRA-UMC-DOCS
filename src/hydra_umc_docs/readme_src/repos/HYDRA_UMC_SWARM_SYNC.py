@@ -92,20 +92,14 @@ EXTRAS = {'security': {'rows': [[{'en': "A machine on the network rewrites the s
                          'ja': '巨大または遅いリクエストがノードを占有してしまう',
                          'zh': '巨大或缓慢的请求拖垮节点',
                          'pt': 'Um pedido enorme ou lento deixa o nó sem serviço'},
-                        {'en': 'A body over 1 MiB is refused with 413 before it is read, and four worker threads serve requests so one slow upload holds only one of '
-                               'them',
-                         'es': 'Un cuerpo de más de 1 MiB se rechaza con 413 antes de leerlo, y cuatro hilos atienden las peticiones, así que una subida lenta solo '
-                               'retiene uno',
-                         'de': 'Ein Body über 1 MiB wird vor dem Lesen mit 413 abgelehnt, und vier Arbeitsthreads bedienen Anfragen, sodass ein langsamer Upload nur '
-                               'einen davon blockiert',
-                         'fr': "Un corps de plus de 1 MiB est refusé avec 413 avant d'être lu, et quatre fils servent les requêtes, si bien qu'un envoi lent n'en "
-                               "retient qu'un",
-                         'it': 'Un corpo oltre 1 MiB è rifiutato con 413 prima di essere letto, e quattro thread servono le richieste, così un upload lento ne trattiene '
-                               'uno solo',
-                         'ja': '1 MiB を超える本文は読み込む前に 413 で拒否され、4 本のワーカースレッドが処理するため、遅いアップロードが止めるのは 1 本だけです',
-                         'zh': '超过 1 MiB 的请求体在读取前即以 413 拒绝，四个工作线程处理请求，因此缓慢的上传只占用其中一个',
-                         'pt': 'Um corpo acima de 1 MiB é recusado com 413 antes de ser lido, e quatro threads atendem os pedidos, de modo que um envio lento prende '
-                               'apenas uma'},
+                        {'en': 'A body over 1 MiB is refused with 413 before the program reads it, a pool of 64 threads serves the requests, a body has 15 seconds to arrive and `/health` never waits for the pool',
+                         'es': 'Un cuerpo de más de 1 MiB se rechaza con 413 antes de que el programa lo lea, 64 hilos atienden las peticiones, un cuerpo tiene 15 segundos para llegar y `/health` nunca espera a esos hilos',
+                         'de': 'Ein Body über 1 MiB wird mit 413 abgelehnt, bevor das Programm ihn liest, 64 Threads bedienen die Anfragen, ein Body hat 15 Sekunden zum Ankommen und `/health` wartet nie auf diese Threads',
+                         'fr': 'Un corps de plus de 1 MiB est refusé avec 413 avant que le programme ne le lise, 64 fils servent les requêtes, un corps a 15 secondes pour arriver et `/health` n’attend jamais ces fils',
+                         'it': 'Un corpo oltre 1 MiB è rifiutato con 413 prima che il programma lo legga, 64 thread servono le richieste, un corpo ha 15 secondi per arrivare e `/health` non aspetta mai quei thread',
+                         'ja': '1 MiB を超える本文はプログラムが読む前に 413 で拒否され、64 本のスレッドがリクエストを処理します。本文は 15 秒以内に届く必要があり、`/health` はそのスレッドを待ちません',
+                         'zh': '超过 1 MiB 的请求体在程序读取前即以 413 拒绝，64 个线程处理请求，请求体必须在 15 秒内到达，`/health` 从不等待这些线程',
+                         'pt': 'Um corpo acima de 1 MiB é recusado com 413 antes de o programa o ler, 64 threads atendem os pedidos, um corpo tem 15 segundos para chegar e `/health` nunca espera por essas threads'},
                         '`src/server.rs`'],
                        [{'en': 'A power cut leaves a truncated state file',
                          'es': 'Un corte de corriente deja un fichero de estado truncado',

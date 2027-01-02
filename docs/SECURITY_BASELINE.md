@@ -76,8 +76,8 @@ These exist and work, but a default installation does not have them. They are th
 | `HYDRA_UMC_UPDATER_REQUIRE_SIGNED=1` | off | Signed commits only |
 | `SWARM_SYNC_SHARED_SECRET` | off | Shared-secret authentication |
 | `HYDRA_UMC_HEALTH_OPEN=1` (`health.open`) | off | `GET /health` answers without a sign-in with a bare report; until then `404` |
-| `HYDRA_UMC_SAFETY_PUBLISH_STOP=1` (`safety.publishGlobalStop`) | off | A global stop is also announced on the MQTT bridge as a retained `SAFE_STOP` |
-| `HYDRA_UMC_<BRIDGE>_GLOBAL_STOP=1` | off | The AMR, CNC, LASER, OPENPNP, PRINTER3D and ROS2 bridges refuse what moves while that announcement says `SAFE_STOP` (or cannot be read) |
+| `HYDRA_UMC_SAFETY_PUBLISH_STOP=0` (`safety.publishGlobalStop`) | on | A global stop is also announced on the MQTT bridge, while the bridge is on, as a retained `SAFE_STOP`; `0` switches the announcement off |
+| `HYDRA_UMC_<BRIDGE>_GLOBAL_STOP=0` | on | The AMR, CNC, DROIDS, LASER, OPENPNP, PRINTER3D, ROS2 and UAV bridges refuse what moves while that announcement says `SAFE_STOP` (or cannot be read); `0` switches that off |
 | `HYDRA_UMC_CONNECTION_RECORD_ADDRESS=1` (`connections.recordAddress`) | off | The history of connections also keeps the address and user agent of each client (personal data), shown to administrators only |
 | `HYDRA_UMC_CAMERA_AUTH=open` (`camera.open`) | tickets required | Camera pictures without a ticket: lowers protection, off on purpose |
 | `HYDRA_UMC_WS_QUERY_TOKEN=allow` (`websocket.allowQueryToken`) | refused | A token in the WebSocket address (it stays in proxy logs): lowers protection |

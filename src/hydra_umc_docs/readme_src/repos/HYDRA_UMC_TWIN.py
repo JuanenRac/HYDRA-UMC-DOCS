@@ -105,3 +105,10 @@ _BODY_BASE = BODY
 
 def BODY(lg, ctx):  # type: ignore[no-redef]
     return _K.apply_addenda(_BODY_BASE(lg, ctx), ADDENDA, lg)
+
+
+# More rows of the configuration table, placed after the one they belong with.
+_AT = [row[0] for row in EXTRAS["configuration"]["rows"]].index('`--dryrun`') + 1
+EXTRAS["configuration"]["rows"][_AT:_AT] = [
+    ['`--accept-commanded-state`', 'off', {'en': 'also take `commanded` positions as measured enough to certify and to pass a dry run', 'es': 'aceptar también posiciones `commanded` para certificar y aprobar un ensayo', 'de': 'auch `commanded`-Positionen zum Zertifizieren und für einen Probelauf akzeptieren', 'fr': 'accepter aussi les positions `commanded` pour certifier et valider un essai à blanc', 'it': 'accettare anche le posizioni `commanded` per certificare e superare una prova a secco', 'ja': '認証とドライランの合格に `commanded` の位置も受け付ける', 'zh': '在认证和通过试运行时也接受 `commanded` 位置', 'pt': 'aceitar também posições `commanded` para certificar e aprovar um ensaio'}],
+]

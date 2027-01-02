@@ -20,7 +20,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Démarre maximisée avec un minimum de 1280x720 (selon la propre
+Démarre maximisée avec un minimum de 1280x800 (selon la propre
 spécification de design de cette app) - appuyez sur **F11** pour basculer
 entre le plein écran et une fenêtre maximisée normale à tout moment, donc
 elle ne vous piège jamais vraiment sans issue de secours. Utilisez le

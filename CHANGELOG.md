@@ -4,6 +4,7 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- The README sources now carry the notes that had been written straight into the published READMEs, so the generator no longer loses them; the global stop is described as it comes now (announced by the server and obeyed by the bridges by default, the Spot session of the droids bridge not cut unless asked).
 - **The safety note of every README says what has been tried on the bench** (a Parol6 arm with its own firmware, a 3D printer, a CNC and a pick and place machine, never a laser; the CAN stop chain only on a computer), in the eight languages.
 - **Hardware status of Android Control, DSI, Watch, Suite and the CNC bridge: tried on the bench.** The threat model says when the zone logic can send a stop.
 - The README sources describe the new switches of the AMR, UAV, 3D printer and industrial gateway repositories.

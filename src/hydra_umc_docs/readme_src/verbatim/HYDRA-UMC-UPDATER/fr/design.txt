@@ -78,6 +78,7 @@
   puisque cet outil est aussi destiné à tourner sur le propre PC d'un
   développeur, où chaque projet découvert est tout aussi légitime à inspecter.
 - **Aucune logique de build par stack dans cet outil.** L'écosystème couvre 7 chaînes d'outils (Python, Rust, Go, Node/TS, Android/Kotlin, Flutter, firmware ARM). Réimplémenter `npm install && npm run build` / `cargo build --release` / `./gradlew assembleDebug` / etc. ICI créerait un second endroit qui prétend savoir compiler chaque projet, assuré de dériver des vérifications réelles (et déjà correctes) du projet lui-même. `install.py` n'exécute à la place que le `build-test.sh` non versionnant du projet (`build-test.bat` sous Windows), qui vérifie sans incrémenter aucune version ; un projet qui n'en a pas est refusé avec « No non-versioning build-test.sh/.bat found ».
+- Ce qui est **installé** est la release publiée (ou le commit d'un train), pas la tête de la branche affichée comme version. Les modifications et les commits locaux sont d'abord refusés ; la release est ensuite appliquée avec `git reset --hard`.
 - **Contenu brut de GitHub, pas l'API des Releases.** Voir la section 2 -
   la convention de versionnage de cet écosystème ne crée jamais de
   tag/release, donc l'API des Releases serait activement fausse ici, pas
