@@ -77,7 +77,7 @@ A reader from outside the project read the READMEs of the family and concluded t
 
 | Claim that was read | Reality |
 |---|---|
-| A wired hardware E-STOP stops the machines | No E-STOP path exists in the firmware. `POST /api/stop-all` changes the state held by the server and the zone logic only *requests* a stop through a requester that sends nothing. A physical stop has to be a physical device |
+| A wired hardware E-STOP stops the machines | No E-STOP path exists in the firmware. `POST /api/stop-all` changes the state held by the server and the zone logic only *requests* a stop, through a requester that sends nothing unless a CAN configuration is given; the CAN stop chain has been tested only on a computer. A physical stop has to be a physical device |
 | The firmware enforces kinematic limits and torque limits | It does not. Limits exist only as software checks (server, kinematics validation, hardware-in-the-loop interlock), and no part of the family senses or controls torque |
 | Firmware updates are signed | The HYDRA-UMC bootloaders check a CRC-32 and an Ed25519 signature of the image digest, and a release build refuses the published development keys. The bootloaders of URTC behind the relay verify an Ed25519 record too (the main board) or install only an image the main board confirmed (an expansion board), and the update manifest carries a hash, not a signature |
 | Nodes authenticate each other with mutual TLS | TLS and mutual TLS are optional, off by default and only offered by the broker and the gateway. There is no node-to-node mutual TLS |
