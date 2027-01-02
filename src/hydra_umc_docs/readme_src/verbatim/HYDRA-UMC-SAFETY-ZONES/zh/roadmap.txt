@@ -9,8 +9,4 @@
 
 * 基于 Hailo-8 空间分割的真实 3D 占用地图，用于真正产生 `check` 目前作为
   JSON 输入所期望的检测对象位置。
-* 机器人自身结构的动态自遮挡屏蔽。
-* 面向 [HYDRA-UMC](https://github.com/JuanenRac/HYDRA-UMC) 的、实现
-  `EStopRequester` 的真实 CAN 传输——`estop.py` 已经定义了真实实现需要满足
-  的接口。
 * 任何真正的安全认证工作（上方 ISO 13849-1 徽章表达的是目标，而非已完成的认证）。

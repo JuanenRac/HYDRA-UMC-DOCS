@@ -99,9 +99,9 @@ run.bat check --zones zones.json --detections detections.json --observation obse
 A mesma lógica de `check` também está acessível por HTTP, para chamadores que não são a própria CLI - `zones`/`detections`/`observation` viajam no corpo JSON em vez de um caminho de ficheiro:
 
 ```bash
-./run.sh serve --addr 127.0.0.1 --port 8108
+./run.sh serve --addr 127.0.0.1 --port 8108 --zones-file docs/zones.separation.example.json
 # noutro terminal:
-curl -s -X POST http://127.0.0.1:8108/check -d '{"zones": {...}, "detections": {...}, "observation": {...}}'
+curl -s -X POST http://127.0.0.1:8108/check -d '{"detections": {...}, "observation": {...}}'
 ```
 
 Veja [`docs/CLI_REFERENCE.md`](docs/CLI_REFERENCE.md) para a referência completa de comandos/opções/códigos de saída, incluindo cada estado real (`READY`/`WARNING`/`DANGER`/`INHIBITED`) capturado de uma execução verdadeira.

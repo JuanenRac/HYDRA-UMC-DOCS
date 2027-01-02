@@ -73,6 +73,7 @@
   meant to run on a developer's own PC where every discovered project is
   fair game to inspect.
 - **No per-stack build logic in this tool.** The ecosystem spans 7 toolchains (Python, Rust, Go, Node/TS, Android/Kotlin, Flutter, ARM firmware). Reimplementing `npm install && npm run build` / `cargo build --release` / `./gradlew assembleDebug` / etc. HERE would create a second place that claims to know how to build each project, guaranteed to drift from that project's own real (and already correct) checks. `install.py` instead runs only the project's own non-versioning `build-test.sh` (`build-test.bat` on Windows), which verifies without incrementing any version; a project without one is refused with "No non-versioning build-test.sh/.bat found".
+- What is **installed** is the published release (or the commit of a train), not the head of the branch shown as version. Local changes and local commits are refused first; a release is then applied with `git reset --hard`.
 - **GitHub raw content, not the Releases API.** See section 2 above -
   this ecosystem's versioning convention never creates a tag/release, so
   the Releases API would be actively wrong here, not just less

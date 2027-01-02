@@ -20,7 +20,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Starts maximized at a 1280x720 minimum (per this app's own design spec)
+Starts maximized at a 1280x800 minimum (per this app's own design spec)
 - press **F11** to toggle between fullscreen and the maximized
 window at any time, so it never actually traps you without an escape
 hatch. Use the **Servers** panel to scan your network or add a HYDRA-UMC

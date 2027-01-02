@@ -2,7 +2,5 @@
 
 **What is still open, in no particular order and with no committed timeline:**
 
-* Real 3D occupancy mapping from Hailo-8 spatial segmentation, to actually produce the detected-object positions `check` currently expects as a JSON input.
-* Dynamic self-occlusion masking of the robot's own structure.
 * A real CAN transport implementing `EStopRequester` towards [HYDRA-UMC](https://github.com/JuanenRac/HYDRA-UMC) - `estop.py` already defines the interface a real implementation would need to satisfy.
 * Any real safety certification work (the ISO 13849-1 badge above states an aspiration, not a completed certification).

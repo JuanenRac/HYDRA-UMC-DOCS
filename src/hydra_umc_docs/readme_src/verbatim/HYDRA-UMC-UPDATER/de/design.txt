@@ -80,6 +80,7 @@
   selbe Tool auch auf dem eigenen PC eines Entwicklers laufen soll, wo
   jedes entdeckte Projekt gleichermaßen zulässig zu inspizieren ist.
 - **Keine stack-spezifische Build-Logik in diesem Werkzeug.** Das Ökosystem umfasst 7 Toolchains (Python, Rust, Go, Node/TS, Android/Kotlin, Flutter, ARM-Firmware). `npm install && npm run build` / `cargo build --release` / `./gradlew assembleDebug` / usw. HIER nachzubauen würde einen zweiten Ort schaffen, der behauptet zu wissen, wie jedes Projekt gebaut wird, und garantiert von den echten (und bereits korrekten) Prüfungen des Projekts selbst abdriftet. `install.py` führt stattdessen nur das nicht versionierende `build-test.sh` des Projekts aus (`build-test.bat` unter Windows), das prüft, ohne eine Version zu erhöhen; ein Projekt ohne ein solches wird mit "No non-versioning build-test.sh/.bat found" abgelehnt.
+- **Installiert** wird das veröffentlichte Release (oder der Commit eines Zugs), nicht die Spitze des Branchs, die als Version angezeigt wird. Lokale Änderungen und Commits werden zuerst abgelehnt; danach wird ein Release mit `git reset --hard` angewendet.
 - **GitHub-Rohinhalt, nicht die Releases-API.** Siehe Abschnitt 2 oben -
   die Versionierungskonvention dieses Ökosystems erzeugt nie ein
   Tag/Release, daher wäre die Releases-API hier aktiv falsch, nicht nur
