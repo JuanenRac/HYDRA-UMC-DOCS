@@ -4,6 +4,10 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **The safety note of every README says what has been tried on the bench** (a Parol6 arm with its own firmware, a 3D printer, a CNC and a pick and place machine, never a laser; the CAN stop chain only on a computer), in the eight languages.
+- **Hardware status of Android Control, DSI, Watch, Suite and the CNC bridge: tried on the bench.** The threat model says when the zone logic can send a stop.
+- The README sources describe the new switches of the AMR, UAV, 3D printer and industrial gateway repositories.
+
 - README texts and At a glance data of HYDRA-UMC: the hardware statement is a bench setup (Nucleo/G474, no board of the design populated), not daily use.
 
 - README sources, 8 languages: the Studio kit texts say that HYDRA-UMC-STUDIO uses the kit, and the vision streamer quickstart serves its cameras with `stream serve-all --config cameras.json --port 8100`.

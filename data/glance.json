@@ -10,7 +10,7 @@
       }
     },
     "HYDRA-UMC-ANDROID-CONTROL": {
-      "hardware": "in_use",
+      "hardware": "bench",
       "tests": {
         "count": 908,
         "command": "./gradlew testDebugUnitTest",
@@ -59,7 +59,7 @@
       }
     },
     "HYDRA-UMC-BRIDGE-CNC": {
-      "hardware": "simulated",
+      "hardware": "bench",
       "tests": {
         "count": 419,
         "command": "python tools/build_test.py",
@@ -67,12 +67,12 @@
       },
       "rows": {
         "interface": "documented_tested",
-        "integration": "contract",
+        "integration": "contract_moved",
         "security": "host_tested",
         "deployment": "release",
         "operation": "logs",
         "stop": "not_wired",
-        "protocol": "mock"
+        "protocol": "moved_machine"
       }
     },
     "HYDRA-UMC-BRIDGE-DROIDS": {
@@ -303,7 +303,7 @@
       }
     },
     "HYDRA-UMC-DSI": {
-      "hardware": "simulated",
+      "hardware": "bench",
       "tests": {
         "count": 526,
         "command": "flutter test",
@@ -694,7 +694,7 @@
       }
     },
     "HYDRA-UMC-SUITE": {
-      "hardware": "simulated",
+      "hardware": "bench",
       "tests": {
         "count": 84,
         "command": "python tools/run_offline_verifiers.py"
@@ -878,7 +878,7 @@
       }
     },
     "HYDRA-UMC-WATCH": {
-      "hardware": "simulated",
+      "hardware": "bench",
       "tests": {
         "count": 274,
         "command": "./gradlew testDebugUnitTest",
